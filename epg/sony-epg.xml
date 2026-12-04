@@ -28,102 +28,6 @@
     <display-name>Sony One Thriller TV</display-name>
     <icon src="https://i.imgur.com/placeholder-thriller.png"/>
   </channel>
-  <programme start="20261202000000 +0000" stop="20261202020000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261202020000 +0000" stop="20261202040000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261202040000 +0000" stop="20261202060000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261202060000 +0000" stop="20261202080000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261202080000 +0000" stop="20261202100000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261202100000 +0000" stop="20261202120000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261202120000 +0000" stop="20261202140000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261202140000 +0000" stop="20261202160000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261202160000 +0000" stop="20261202180000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261202180000 +0000" stop="20261202200000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261202200000 +0000" stop="20261202220000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261202220000 +0000" stop="20261203000000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261203000000 +0000" stop="20261203020000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261203020000 +0000" stop="20261203040000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261203040000 +0000" stop="20261203060000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261203060000 +0000" stop="20261203080000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261203080000 +0000" stop="20261203100000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261203100000 +0000" stop="20261203120000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261203120000 +0000" stop="20261203140000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261203140000 +0000" stop="20261203160000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261203160000 +0000" stop="20261203180000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261203180000 +0000" stop="20261203200000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261203200000 +0000" stop="20261203220000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261203220000 +0000" stop="20261204000000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
   <programme start="20261204000000 +0000" stop="20261204020000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
@@ -700,99 +604,99 @@
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202020000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261216000000 +0000" stop="20261216020000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261202020000 +0000" stop="20261202040000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261216020000 +0000" stop="20261216040000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261202040000 +0000" stop="20261202060000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261216040000 +0000" stop="20261216060000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202080000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261216060000 +0000" stop="20261216080000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261202080000 +0000" stop="20261202100000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261216080000 +0000" stop="20261216100000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261202100000 +0000" stop="20261202120000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261216100000 +0000" stop="20261216120000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202140000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261216120000 +0000" stop="20261216140000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261202140000 +0000" stop="20261202160000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261216140000 +0000" stop="20261216160000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261202160000 +0000" stop="20261202180000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261216160000 +0000" stop="20261216180000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261202200000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261216180000 +0000" stop="20261216200000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261202200000 +0000" stop="20261202220000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261216200000 +0000" stop="20261216220000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261202220000 +0000" stop="20261203000000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261216220000 +0000" stop="20261217000000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203020000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261217000000 +0000" stop="20261217020000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261203020000 +0000" stop="20261203040000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261217020000 +0000" stop="20261217040000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261203040000 +0000" stop="20261203060000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261217040000 +0000" stop="20261217060000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261203060000 +0000" stop="20261203080000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261217060000 +0000" stop="20261217080000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261203080000 +0000" stop="20261203100000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261217080000 +0000" stop="20261217100000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261203100000 +0000" stop="20261203120000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261217100000 +0000" stop="20261217120000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261203120000 +0000" stop="20261203140000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261217120000 +0000" stop="20261217140000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261203140000 +0000" stop="20261203160000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261217140000 +0000" stop="20261217160000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261203160000 +0000" stop="20261203180000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261217160000 +0000" stop="20261217180000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261203180000 +0000" stop="20261203200000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261217180000 +0000" stop="20261217200000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261203200000 +0000" stop="20261203220000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261217200000 +0000" stop="20261217220000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261203220000 +0000" stop="20261204000000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261217220000 +0000" stop="20261218000000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
@@ -1372,101 +1276,101 @@
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202020000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261216000000 +0000" stop="20261216020000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20261202020000 +0000" stop="20261202040000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261216020000 +0000" stop="20261216040000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20261202040000 +0000" stop="20261202060000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261216040000 +0000" stop="20261216060000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202080000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261216060000 +0000" stop="20261216080000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20261202080000 +0000" stop="20261202100000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261216080000 +0000" stop="20261216100000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20261202100000 +0000" stop="20261202120000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261216100000 +0000" stop="20261216120000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202140000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261216120000 +0000" stop="20261216140000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20261202140000 +0000" stop="20261202160000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261216140000 +0000" stop="20261216160000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20261202160000 +0000" stop="20261202180000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261216160000 +0000" stop="20261216180000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261202200000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261216180000 +0000" stop="20261216200000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20261202200000 +0000" stop="20261202220000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261216200000 +0000" stop="20261216220000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20261202220000 +0000" stop="20261203000000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261216220000 +0000" stop="20261217000000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203020000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261217000000 +0000" stop="20261217020000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20261203020000 +0000" stop="20261203040000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261217020000 +0000" stop="20261217040000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20261203040000 +0000" stop="20261203060000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261217040000 +0000" stop="20261217060000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20261203060000 +0000" stop="20261203080000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261217060000 +0000" stop="20261217080000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20261203080000 +0000" stop="20261203100000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261217080000 +0000" stop="20261217100000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20261203100000 +0000" stop="20261203120000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261217100000 +0000" stop="20261217120000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20261203120000 +0000" stop="20261203140000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261217120000 +0000" stop="20261217140000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20261203140000 +0000" stop="20261203160000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261217140000 +0000" stop="20261217160000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20261203160000 +0000" stop="20261203180000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261217160000 +0000" stop="20261217180000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20261203180000 +0000" stop="20261203200000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261217180000 +0000" stop="20261217200000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20261203200000 +0000" stop="20261203220000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261217200000 +0000" stop="20261217220000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20261203220000 +0000" stop="20261204000000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261217220000 +0000" stop="20261218000000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
   <programme start="20261204000000 +0000" stop="20261204020000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
@@ -2044,101 +1948,101 @@
     <title lang="en">To Be Announced</title>
     <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202020000 +0000" channel="SonyOneActionHits">
+  <programme start="20261216000000 +0000" stop="20261216020000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261202020000 +0000" stop="20261202040000 +0000" channel="SonyOneActionHits">
+  <programme start="20261216020000 +0000" stop="20261216040000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261202040000 +0000" stop="20261202060000 +0000" channel="SonyOneActionHits">
+  <programme start="20261216040000 +0000" stop="20261216060000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202080000 +0000" channel="SonyOneActionHits">
+  <programme start="20261216060000 +0000" stop="20261216080000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261202080000 +0000" stop="20261202100000 +0000" channel="SonyOneActionHits">
+  <programme start="20261216080000 +0000" stop="20261216100000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261202100000 +0000" stop="20261202120000 +0000" channel="SonyOneActionHits">
+  <programme start="20261216100000 +0000" stop="20261216120000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202140000 +0000" channel="SonyOneActionHits">
+  <programme start="20261216120000 +0000" stop="20261216140000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261202140000 +0000" stop="20261202160000 +0000" channel="SonyOneActionHits">
+  <programme start="20261216140000 +0000" stop="20261216160000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261202160000 +0000" stop="20261202180000 +0000" channel="SonyOneActionHits">
+  <programme start="20261216160000 +0000" stop="20261216180000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261202200000 +0000" channel="SonyOneActionHits">
+  <programme start="20261216180000 +0000" stop="20261216200000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261202200000 +0000" stop="20261202220000 +0000" channel="SonyOneActionHits">
+  <programme start="20261216200000 +0000" stop="20261216220000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261202220000 +0000" stop="20261203000000 +0000" channel="SonyOneActionHits">
+  <programme start="20261216220000 +0000" stop="20261217000000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203020000 +0000" channel="SonyOneActionHits">
+  <programme start="20261217000000 +0000" stop="20261217020000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261203020000 +0000" stop="20261203040000 +0000" channel="SonyOneActionHits">
+  <programme start="20261217020000 +0000" stop="20261217040000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261203040000 +0000" stop="20261203060000 +0000" channel="SonyOneActionHits">
+  <programme start="20261217040000 +0000" stop="20261217060000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261203060000 +0000" stop="20261203080000 +0000" channel="SonyOneActionHits">
+  <programme start="20261217060000 +0000" stop="20261217080000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261203080000 +0000" stop="20261203100000 +0000" channel="SonyOneActionHits">
+  <programme start="20261217080000 +0000" stop="20261217100000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261203100000 +0000" stop="20261203120000 +0000" channel="SonyOneActionHits">
+  <programme start="20261217100000 +0000" stop="20261217120000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261203120000 +0000" stop="20261203140000 +0000" channel="SonyOneActionHits">
+  <programme start="20261217120000 +0000" stop="20261217140000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261203140000 +0000" stop="20261203160000 +0000" channel="SonyOneActionHits">
+  <programme start="20261217140000 +0000" stop="20261217160000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261203160000 +0000" stop="20261203180000 +0000" channel="SonyOneActionHits">
+  <programme start="20261217160000 +0000" stop="20261217180000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261203180000 +0000" stop="20261203200000 +0000" channel="SonyOneActionHits">
+  <programme start="20261217180000 +0000" stop="20261217200000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261203200000 +0000" stop="20261203220000 +0000" channel="SonyOneActionHits">
+  <programme start="20261217200000 +0000" stop="20261217220000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261203220000 +0000" stop="20261204000000 +0000" channel="SonyOneActionHits">
+  <programme start="20261217220000 +0000" stop="20261218000000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
   <programme start="20261204000000 +0000" stop="20261204020000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
@@ -2716,101 +2620,101 @@
     <title lang="en">To Be Announced</title>
     <category lang="en">Action</category>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202020000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261216000000 +0000" stop="20261216020000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
-  <programme start="20261202020000 +0000" stop="20261202040000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261216020000 +0000" stop="20261216040000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
-  <programme start="20261202040000 +0000" stop="20261202060000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261216040000 +0000" stop="20261216060000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202080000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261216060000 +0000" stop="20261216080000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
-  <programme start="20261202080000 +0000" stop="20261202100000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261216080000 +0000" stop="20261216100000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
-  <programme start="20261202100000 +0000" stop="20261202120000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261216100000 +0000" stop="20261216120000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202140000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261216120000 +0000" stop="20261216140000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
-  <programme start="20261202140000 +0000" stop="20261202160000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261216140000 +0000" stop="20261216160000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
-  <programme start="20261202160000 +0000" stop="20261202180000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261216160000 +0000" stop="20261216180000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261202200000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261216180000 +0000" stop="20261216200000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
-  <programme start="20261202200000 +0000" stop="20261202220000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261216200000 +0000" stop="20261216220000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
-  <programme start="20261202220000 +0000" stop="20261203000000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261216220000 +0000" stop="20261217000000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203020000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261217000000 +0000" stop="20261217020000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
-  <programme start="20261203020000 +0000" stop="20261203040000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261217020000 +0000" stop="20261217040000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
-  <programme start="20261203040000 +0000" stop="20261203060000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261217040000 +0000" stop="20261217060000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
-  <programme start="20261203060000 +0000" stop="20261203080000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261217060000 +0000" stop="20261217080000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
-  <programme start="20261203080000 +0000" stop="20261203100000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261217080000 +0000" stop="20261217100000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
-  <programme start="20261203100000 +0000" stop="20261203120000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261217100000 +0000" stop="20261217120000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
-  <programme start="20261203120000 +0000" stop="20261203140000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261217120000 +0000" stop="20261217140000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
-  <programme start="20261203140000 +0000" stop="20261203160000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261217140000 +0000" stop="20261217160000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
-  <programme start="20261203160000 +0000" stop="20261203180000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261217160000 +0000" stop="20261217180000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
-  <programme start="20261203180000 +0000" stop="20261203200000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261217180000 +0000" stop="20261217200000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
-  <programme start="20261203200000 +0000" stop="20261203220000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261217200000 +0000" stop="20261217220000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
-  <programme start="20261203220000 +0000" stop="20261204000000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261217220000 +0000" stop="20261218000000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
   <programme start="20261204000000 +0000" stop="20261204020000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
@@ -3388,101 +3292,101 @@
     <title lang="en">To Be Announced</title>
     <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202020000 +0000" channel="SonyOneFaves">
+  <programme start="20261216000000 +0000" stop="20261216020000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261202020000 +0000" stop="20261202040000 +0000" channel="SonyOneFaves">
+  <programme start="20261216020000 +0000" stop="20261216040000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261202040000 +0000" stop="20261202060000 +0000" channel="SonyOneFaves">
+  <programme start="20261216040000 +0000" stop="20261216060000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202080000 +0000" channel="SonyOneFaves">
+  <programme start="20261216060000 +0000" stop="20261216080000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261202080000 +0000" stop="20261202100000 +0000" channel="SonyOneFaves">
+  <programme start="20261216080000 +0000" stop="20261216100000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261202100000 +0000" stop="20261202120000 +0000" channel="SonyOneFaves">
+  <programme start="20261216100000 +0000" stop="20261216120000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202140000 +0000" channel="SonyOneFaves">
+  <programme start="20261216120000 +0000" stop="20261216140000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261202140000 +0000" stop="20261202160000 +0000" channel="SonyOneFaves">
+  <programme start="20261216140000 +0000" stop="20261216160000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261202160000 +0000" stop="20261202180000 +0000" channel="SonyOneFaves">
+  <programme start="20261216160000 +0000" stop="20261216180000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261202200000 +0000" channel="SonyOneFaves">
+  <programme start="20261216180000 +0000" stop="20261216200000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261202200000 +0000" stop="20261202220000 +0000" channel="SonyOneFaves">
+  <programme start="20261216200000 +0000" stop="20261216220000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261202220000 +0000" stop="20261203000000 +0000" channel="SonyOneFaves">
+  <programme start="20261216220000 +0000" stop="20261217000000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203020000 +0000" channel="SonyOneFaves">
+  <programme start="20261217000000 +0000" stop="20261217020000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261203020000 +0000" stop="20261203040000 +0000" channel="SonyOneFaves">
+  <programme start="20261217020000 +0000" stop="20261217040000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261203040000 +0000" stop="20261203060000 +0000" channel="SonyOneFaves">
+  <programme start="20261217040000 +0000" stop="20261217060000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261203060000 +0000" stop="20261203080000 +0000" channel="SonyOneFaves">
+  <programme start="20261217060000 +0000" stop="20261217080000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261203080000 +0000" stop="20261203100000 +0000" channel="SonyOneFaves">
+  <programme start="20261217080000 +0000" stop="20261217100000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261203100000 +0000" stop="20261203120000 +0000" channel="SonyOneFaves">
+  <programme start="20261217100000 +0000" stop="20261217120000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261203120000 +0000" stop="20261203140000 +0000" channel="SonyOneFaves">
+  <programme start="20261217120000 +0000" stop="20261217140000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261203140000 +0000" stop="20261203160000 +0000" channel="SonyOneFaves">
+  <programme start="20261217140000 +0000" stop="20261217160000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261203160000 +0000" stop="20261203180000 +0000" channel="SonyOneFaves">
+  <programme start="20261217160000 +0000" stop="20261217180000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261203180000 +0000" stop="20261203200000 +0000" channel="SonyOneFaves">
+  <programme start="20261217180000 +0000" stop="20261217200000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261203200000 +0000" stop="20261203220000 +0000" channel="SonyOneFaves">
+  <programme start="20261217200000 +0000" stop="20261217220000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261203220000 +0000" stop="20261204000000 +0000" channel="SonyOneFaves">
+  <programme start="20261217220000 +0000" stop="20261218000000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
   <programme start="20261204000000 +0000" stop="20261204020000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
@@ -4060,101 +3964,101 @@
     <title lang="en">To Be Announced</title>
     <category lang="en">Series</category>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202020000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261216000000 +0000" stop="20261216020000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20261202020000 +0000" stop="20261202040000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261216020000 +0000" stop="20261216040000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20261202040000 +0000" stop="20261202060000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261216040000 +0000" stop="20261216060000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202080000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261216060000 +0000" stop="20261216080000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20261202080000 +0000" stop="20261202100000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261216080000 +0000" stop="20261216100000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20261202100000 +0000" stop="20261202120000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261216100000 +0000" stop="20261216120000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202140000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261216120000 +0000" stop="20261216140000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20261202140000 +0000" stop="20261202160000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261216140000 +0000" stop="20261216160000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20261202160000 +0000" stop="20261202180000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261216160000 +0000" stop="20261216180000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261202200000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261216180000 +0000" stop="20261216200000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20261202200000 +0000" stop="20261202220000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261216200000 +0000" stop="20261216220000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20261202220000 +0000" stop="20261203000000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261216220000 +0000" stop="20261217000000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203020000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261217000000 +0000" stop="20261217020000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20261203020000 +0000" stop="20261203040000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261217020000 +0000" stop="20261217040000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20261203040000 +0000" stop="20261203060000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261217040000 +0000" stop="20261217060000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20261203060000 +0000" stop="20261203080000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261217060000 +0000" stop="20261217080000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20261203080000 +0000" stop="20261203100000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261217080000 +0000" stop="20261217100000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20261203100000 +0000" stop="20261203120000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261217100000 +0000" stop="20261217120000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20261203120000 +0000" stop="20261203140000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261217120000 +0000" stop="20261217140000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20261203140000 +0000" stop="20261203160000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261217140000 +0000" stop="20261217160000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20261203160000 +0000" stop="20261203180000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261217160000 +0000" stop="20261217180000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20261203180000 +0000" stop="20261203200000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261217180000 +0000" stop="20261217200000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20261203200000 +0000" stop="20261203220000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261217200000 +0000" stop="20261217220000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20261203220000 +0000" stop="20261204000000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261217220000 +0000" stop="20261218000000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
   <programme start="20261204000000 +0000" stop="20261204020000 +0000" channel="SonyOneThrillerTV">
     <title lang="en">To Be Announced</title>
@@ -4729,6 +4633,102 @@
     <category lang="en">Thriller</category>
   </programme>
   <programme start="20261215220000 +0000" stop="20261216000000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261216000000 +0000" stop="20261216020000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261216020000 +0000" stop="20261216040000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261216040000 +0000" stop="20261216060000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261216060000 +0000" stop="20261216080000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261216080000 +0000" stop="20261216100000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261216100000 +0000" stop="20261216120000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261216120000 +0000" stop="20261216140000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261216140000 +0000" stop="20261216160000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261216160000 +0000" stop="20261216180000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261216180000 +0000" stop="20261216200000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261216200000 +0000" stop="20261216220000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261216220000 +0000" stop="20261217000000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261217000000 +0000" stop="20261217020000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261217020000 +0000" stop="20261217040000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261217040000 +0000" stop="20261217060000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261217060000 +0000" stop="20261217080000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261217080000 +0000" stop="20261217100000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261217100000 +0000" stop="20261217120000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261217120000 +0000" stop="20261217140000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261217140000 +0000" stop="20261217160000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261217160000 +0000" stop="20261217180000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261217180000 +0000" stop="20261217200000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261217200000 +0000" stop="20261217220000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261217220000 +0000" stop="20261218000000 +0000" channel="SonyOneThrillerTV">
     <title lang="en">To Be Announced</title>
     <category lang="en">Thriller</category>
   </programme>
