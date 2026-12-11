@@ -1,6 +1,6 @@
 # Auto-updated EPG files
 
-Last run: 2026-12-11 08:18 UTC
+Last run: 2026-12-11 20:54 UTC
 
 ## Main combined file (use this)
 
