@@ -1,6 +1,6 @@
 # Auto-updated EPG files
 
-Last run: 2026-12-10 19:52 UTC
+Last run: 2026-12-11 08:18 UTC
 
 ## Main combined file (use this)
 
@@ -9,8 +9,8 @@ Last run: 2026-12-10 19:52 UTC
 ## Individual mirrors (optional)
 
 - `cinema_one_legacy.xml` (1.0 KB)
-- `cinemaone-ctc.xml` (27.1 KB)
-- `epg_PH.xml` (1627.4 KB)
+- `cinemaone-ctc.xml` (23.6 KB)
+- `epg_PH.xml` (1626.9 KB)
 - `ph-tv-epg.xml` (369.2 KB)
 - `sony-epg.xml` (229.8 KB)
 
