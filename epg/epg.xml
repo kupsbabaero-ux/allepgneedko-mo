@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<tv generator-info-name="ph-epg-auto" generator-info-url="https://github.com/" date="20261216080040 +0000"><channel id="TV5.ph">
+<tv generator-info-name="ph-epg-auto" generator-info-url="https://github.com/" date="20261216152859 +0000"><channel id="TV5.ph">
     <display-name>TV5</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/TV5_Logo_2021.svg/200px-TV5_Logo_2021.svg.png" />
   </channel>
@@ -393,6 +393,26 @@
   <channel id="SonyOneThrillerTV">
     <display-name>Sony One Thriller TV</display-name>
     <icon src="https://i.imgur.com/placeholder-thriller.png" />
+  </channel>
+  <channel id="470612">
+    <display-name lang="Canada">Citytv Calgary</display-name>
+    <icon src="" />
+  </channel>
+  <channel id="470487">
+    <display-name lang="Canada">Citytv Edmonton</display-name>
+    <icon src="" />
+  </channel>
+  <channel id="470911">
+    <display-name lang="Canada">Citytv Montreal</display-name>
+    <icon src="" />
+  </channel>
+  <channel id="470862">
+    <display-name lang="Canada">Citytv Toronto HD</display-name>
+    <icon src="" />
+  </channel>
+  <channel id="369786">
+    <display-name lang="Singapore">HBO Family (HD)</display-name>
+    <icon src="" />
   </channel>
   <channel id="484241">
     <display-name lang="Singapore">Cinema One Global</display-name>
@@ -46722,71 +46742,23 @@
     <category lang="en">General</category>
     <episode-num system="clickthecity">111583</episode-num>
   </programme>
-<programme start="20261215170000 +0800" stop="20261215190000 +0800" channel="CinemaOne.ph">
+<programme start="20261216170000 +0800" stop="20261216190000 +0800" channel="CinemaOne.ph">
     <title lang="en">Shake, Rattle &amp; Roll 12</title>
     <desc lang="en">Live schedule fetched from ClickTheCity EPG listings.</desc>
   </programme>
-  <programme start="20261215190000 +0800" stop="20261215210000 +0800" channel="CinemaOne.ph">
+  <programme start="20261216190000 +0800" stop="20261216210000 +0800" channel="CinemaOne.ph">
     <title lang="en">Last Night</title>
     <desc lang="en">Live schedule fetched from ClickTheCity EPG listings.</desc>
   </programme>
-  <programme start="20261215210000 +0800" stop="20261215230000 +0800" channel="CinemaOne.ph">
+  <programme start="20261216210000 +0800" stop="20261216230000 +0800" channel="CinemaOne.ph">
     <title lang="en">The Love Affair</title>
     <desc lang="en">Live schedule fetched from ClickTheCity EPG listings.</desc>
   </programme>
-  <programme start="20261215230000 +0800" stop="20261216010000 +0800" channel="CinemaOne.ph">
+  <programme start="20261216230000 +0800" stop="20261217010000 +0800" channel="CinemaOne.ph">
     <title lang="en">Abandoned</title>
     <desc lang="en">Live schedule fetched from ClickTheCity EPG listings.</desc>
   </programme>
-<programme start="20261215000000 +0000" stop="20261215020000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261215020000 +0000" stop="20261215040000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261215040000 +0000" stop="20261215060000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261215060000 +0000" stop="20261215080000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261215080000 +0000" stop="20261215100000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261215100000 +0000" stop="20261215120000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261215120000 +0000" stop="20261215140000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261215140000 +0000" stop="20261215160000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261215160000 +0000" stop="20261215180000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261215180000 +0000" stop="20261215200000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261215200000 +0000" stop="20261215220000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261215220000 +0000" stop="20261216000000 +0000" channel="SonyCine">
-    <title lang="en">To Be Announced</title>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261216000000 +0000" stop="20261216020000 +0000" channel="SonyCine">
+<programme start="20261216000000 +0000" stop="20261216020000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
@@ -47410,51 +47382,51 @@
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261215000000 +0000" stop="20261215020000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261229000000 +0000" stop="20261229020000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261215020000 +0000" stop="20261215040000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261229020000 +0000" stop="20261229040000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261215040000 +0000" stop="20261215060000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261229040000 +0000" stop="20261229060000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261215060000 +0000" stop="20261215080000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261229060000 +0000" stop="20261229080000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261215080000 +0000" stop="20261215100000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261229080000 +0000" stop="20261229100000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261215100000 +0000" stop="20261215120000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261229100000 +0000" stop="20261229120000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261215120000 +0000" stop="20261215140000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261229120000 +0000" stop="20261229140000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261215140000 +0000" stop="20261215160000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261229140000 +0000" stop="20261229160000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261215160000 +0000" stop="20261215180000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261229160000 +0000" stop="20261229180000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261215180000 +0000" stop="20261215200000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261229180000 +0000" stop="20261229200000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261215200000 +0000" stop="20261215220000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261229200000 +0000" stop="20261229220000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261215220000 +0000" stop="20261216000000 +0000" channel="SonyMoviesChannel">
+  <programme start="20261229220000 +0000" stop="20261230000000 +0000" channel="SonyCine">
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
@@ -48082,53 +48054,53 @@
     <title lang="en">To Be Announced</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261215000000 +0000" stop="20261215020000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261229000000 +0000" stop="20261229020000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20261215020000 +0000" stop="20261215040000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261229020000 +0000" stop="20261229040000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20261215040000 +0000" stop="20261215060000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261229040000 +0000" stop="20261229060000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20261215060000 +0000" stop="20261215080000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261229060000 +0000" stop="20261229080000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20261215080000 +0000" stop="20261215100000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261229080000 +0000" stop="20261229100000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20261215100000 +0000" stop="20261215120000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261229100000 +0000" stop="20261229120000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20261215120000 +0000" stop="20261215140000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261229120000 +0000" stop="20261229140000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20261215140000 +0000" stop="20261215160000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261229140000 +0000" stop="20261229160000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20261215160000 +0000" stop="20261215180000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261229160000 +0000" stop="20261229180000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20261215180000 +0000" stop="20261215200000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261229180000 +0000" stop="20261229200000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20261215200000 +0000" stop="20261215220000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261229200000 +0000" stop="20261229220000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
-  <programme start="20261215220000 +0000" stop="20261216000000 +0000" channel="SonyOneComedyHits">
+  <programme start="20261229220000 +0000" stop="20261230000000 +0000" channel="SonyMoviesChannel">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Movies</category>
   </programme>
   <programme start="20261216000000 +0000" stop="20261216020000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
@@ -48754,53 +48726,53 @@
     <title lang="en">To Be Announced</title>
     <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261215000000 +0000" stop="20261215020000 +0000" channel="SonyOneActionHits">
+  <programme start="20261229000000 +0000" stop="20261229020000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261215020000 +0000" stop="20261215040000 +0000" channel="SonyOneActionHits">
+  <programme start="20261229020000 +0000" stop="20261229040000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261215040000 +0000" stop="20261215060000 +0000" channel="SonyOneActionHits">
+  <programme start="20261229040000 +0000" stop="20261229060000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261215060000 +0000" stop="20261215080000 +0000" channel="SonyOneActionHits">
+  <programme start="20261229060000 +0000" stop="20261229080000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261215080000 +0000" stop="20261215100000 +0000" channel="SonyOneActionHits">
+  <programme start="20261229080000 +0000" stop="20261229100000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261215100000 +0000" stop="20261215120000 +0000" channel="SonyOneActionHits">
+  <programme start="20261229100000 +0000" stop="20261229120000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261215120000 +0000" stop="20261215140000 +0000" channel="SonyOneActionHits">
+  <programme start="20261229120000 +0000" stop="20261229140000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261215140000 +0000" stop="20261215160000 +0000" channel="SonyOneActionHits">
+  <programme start="20261229140000 +0000" stop="20261229160000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261215160000 +0000" stop="20261215180000 +0000" channel="SonyOneActionHits">
+  <programme start="20261229160000 +0000" stop="20261229180000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261215180000 +0000" stop="20261215200000 +0000" channel="SonyOneActionHits">
+  <programme start="20261229180000 +0000" stop="20261229200000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261215200000 +0000" stop="20261215220000 +0000" channel="SonyOneActionHits">
+  <programme start="20261229200000 +0000" stop="20261229220000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261215220000 +0000" stop="20261216000000 +0000" channel="SonyOneActionHits">
+  <programme start="20261229220000 +0000" stop="20261230000000 +0000" channel="SonyOneComedyHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
   </programme>
   <programme start="20261216000000 +0000" stop="20261216020000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
@@ -49426,53 +49398,53 @@
     <title lang="en">To Be Announced</title>
     <category lang="en">Action</category>
   </programme>
-  <programme start="20261215000000 +0000" stop="20261215020000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261229000000 +0000" stop="20261229020000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
-  <programme start="20261215020000 +0000" stop="20261215040000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261229020000 +0000" stop="20261229040000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
-  <programme start="20261215040000 +0000" stop="20261215060000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261229040000 +0000" stop="20261229060000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
-  <programme start="20261215060000 +0000" stop="20261215080000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261229060000 +0000" stop="20261229080000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
-  <programme start="20261215080000 +0000" stop="20261215100000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261229080000 +0000" stop="20261229100000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
-  <programme start="20261215100000 +0000" stop="20261215120000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261229100000 +0000" stop="20261229120000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
-  <programme start="20261215120000 +0000" stop="20261215140000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261229120000 +0000" stop="20261229140000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
-  <programme start="20261215140000 +0000" stop="20261215160000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261229140000 +0000" stop="20261229160000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
-  <programme start="20261215160000 +0000" stop="20261215180000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261229160000 +0000" stop="20261229180000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
-  <programme start="20261215180000 +0000" stop="20261215200000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261229180000 +0000" stop="20261229200000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
-  <programme start="20261215200000 +0000" stop="20261215220000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261229200000 +0000" stop="20261229220000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
-  <programme start="20261215220000 +0000" stop="20261216000000 +0000" channel="SonyOneComedyTV">
+  <programme start="20261229220000 +0000" stop="20261230000000 +0000" channel="SonyOneActionHits">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Comedy</category>
+    <category lang="en">Action</category>
   </programme>
   <programme start="20261216000000 +0000" stop="20261216020000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
@@ -50098,53 +50070,53 @@
     <title lang="en">To Be Announced</title>
     <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261215000000 +0000" stop="20261215020000 +0000" channel="SonyOneFaves">
+  <programme start="20261229000000 +0000" stop="20261229020000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261215020000 +0000" stop="20261215040000 +0000" channel="SonyOneFaves">
+  <programme start="20261229020000 +0000" stop="20261229040000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261215040000 +0000" stop="20261215060000 +0000" channel="SonyOneFaves">
+  <programme start="20261229040000 +0000" stop="20261229060000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261215060000 +0000" stop="20261215080000 +0000" channel="SonyOneFaves">
+  <programme start="20261229060000 +0000" stop="20261229080000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261215080000 +0000" stop="20261215100000 +0000" channel="SonyOneFaves">
+  <programme start="20261229080000 +0000" stop="20261229100000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261215100000 +0000" stop="20261215120000 +0000" channel="SonyOneFaves">
+  <programme start="20261229100000 +0000" stop="20261229120000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261215120000 +0000" stop="20261215140000 +0000" channel="SonyOneFaves">
+  <programme start="20261229120000 +0000" stop="20261229140000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261215140000 +0000" stop="20261215160000 +0000" channel="SonyOneFaves">
+  <programme start="20261229140000 +0000" stop="20261229160000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261215160000 +0000" stop="20261215180000 +0000" channel="SonyOneFaves">
+  <programme start="20261229160000 +0000" stop="20261229180000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261215180000 +0000" stop="20261215200000 +0000" channel="SonyOneFaves">
+  <programme start="20261229180000 +0000" stop="20261229200000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261215200000 +0000" stop="20261215220000 +0000" channel="SonyOneFaves">
+  <programme start="20261229200000 +0000" stop="20261229220000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
-  <programme start="20261215220000 +0000" stop="20261216000000 +0000" channel="SonyOneFaves">
+  <programme start="20261229220000 +0000" stop="20261230000000 +0000" channel="SonyOneComedyTV">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
   </programme>
   <programme start="20261216000000 +0000" stop="20261216020000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
@@ -50770,53 +50742,53 @@
     <title lang="en">To Be Announced</title>
     <category lang="en">Series</category>
   </programme>
-  <programme start="20261215000000 +0000" stop="20261215020000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261229000000 +0000" stop="20261229020000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20261215020000 +0000" stop="20261215040000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261229020000 +0000" stop="20261229040000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20261215040000 +0000" stop="20261215060000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261229040000 +0000" stop="20261229060000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20261215060000 +0000" stop="20261215080000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261229060000 +0000" stop="20261229080000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20261215080000 +0000" stop="20261215100000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261229080000 +0000" stop="20261229100000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20261215100000 +0000" stop="20261215120000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261229100000 +0000" stop="20261229120000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20261215120000 +0000" stop="20261215140000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261229120000 +0000" stop="20261229140000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20261215140000 +0000" stop="20261215160000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261229140000 +0000" stop="20261229160000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20261215160000 +0000" stop="20261215180000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261229160000 +0000" stop="20261229180000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20261215180000 +0000" stop="20261215200000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261229180000 +0000" stop="20261229200000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20261215200000 +0000" stop="20261215220000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261229200000 +0000" stop="20261229220000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
-  <programme start="20261215220000 +0000" stop="20261216000000 +0000" channel="SonyOneThrillerTV">
+  <programme start="20261229220000 +0000" stop="20261230000000 +0000" channel="SonyOneFaves">
     <title lang="en">To Be Announced</title>
-    <category lang="en">Thriller</category>
+    <category lang="en">Series</category>
   </programme>
   <programme start="20261216000000 +0000" stop="20261216020000 +0000" channel="SonyOneThrillerTV">
     <title lang="en">To Be Announced</title>
@@ -51441,6 +51413,2644 @@
   <programme start="20261228220000 +0000" stop="20261229000000 +0000" channel="SonyOneThrillerTV">
     <title lang="en">To Be Announced</title>
     <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261229000000 +0000" stop="20261229020000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261229020000 +0000" stop="20261229040000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261229040000 +0000" stop="20261229060000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261229060000 +0000" stop="20261229080000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261229080000 +0000" stop="20261229100000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261229100000 +0000" stop="20261229120000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261229120000 +0000" stop="20261229140000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261229140000 +0000" stop="20261229160000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261229160000 +0000" stop="20261229180000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261229180000 +0000" stop="20261229200000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261229200000 +0000" stop="20261229220000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+  <programme start="20261229220000 +0000" stop="20261230000000 +0000" channel="SonyOneThrillerTV">
+    <title lang="en">To Be Announced</title>
+    <category lang="en">Thriller</category>
+  </programme>
+<programme channel="470612" start="20261217000000 +0800" stop="20261217003000 +0800">
+    <title lang="zh">Adam's Law</title>
+    <desc>From Judge Judy Sheindlin and her award-winning team of producers comes the future of courtroom TV in "Adam's Law." In a landmark moment in TV history, Judge Sheindlin passes the gavel to her son, Adam Levy.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470612" start="20261217003000 +0800" stop="20261217010000 +0800">
+    <title lang="zh">Adam's Law</title>
+    <desc>From Judge Judy Sheindlin and her award-winning team of producers comes the future of courtroom TV in "Adam's Law." In a landmark moment in TV history, Judge Sheindlin passes the gavel to her son, Adam Levy.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470612" start="20261217010000 +0800" stop="20261217020000 +0800">
+    <title lang="zh">Let's Make a Deal</title>
+    <desc>Contestants in quirky costumes bargain with host Wayne Brady, trading for cash or mystery prizes.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470612" start="20261217020000 +0800" stop="20261217030000 +0800">
+    <title lang="zh">The Price Is Right</title>
+    <desc>Television's longest-running game show, featuring host Drew Carey, where audience members try to win cash and prizes.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470612" start="20261217030000 +0800" stop="20261217033000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470612" start="20261217033000 +0800" stop="20261217040000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470612" start="20261217040000 +0800" stop="20261217050000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>When a young woman goes missing in The Barrens, suspicion turns to the woman's boyfriend; it's up to the team to uncover the truth behind her disappearance.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470612" start="20261217050000 +0800" stop="20261217060000 +0800">
+    <title lang="zh">General Hospital</title>
+    <desc>Jason is put on the spot; Joe has a warning for Trina; Serena gets suspicious; Jude lawyers up; Gio has news for Emma.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470612" start="20261217060000 +0800" stop="20261217063000 +0800">
+    <title lang="zh">Tribunal Justice</title>
+    <desc>A man must crawl in and out of his SUV hatchback because his new apartment's parking spot is too tiny to exit his vehicle normally; he cites his landlord's misrepresentation of apartment amenities as one of the reasons he stopped paying rent.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470612" start="20261217063000 +0800" stop="20261217070000 +0800">
+    <title lang="zh">Tribunal Justice</title>
+    <desc>A woman lets her friend borrow money to buy a puppy, but then holds the animal ransom until she is paid back, she claims her friend abandoned the animal.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470612" start="20261217070000 +0800" stop="20261217073000 +0800">
+    <title lang="zh">Judy Justice</title>
+    <desc>A Michigan teen, new to an Atlanta school, sues her 14-year-old classmate for 10,000 dollars in physical and emotional damages after a violent altercation; a shocking video of the fight sheds light on conflicting accusations of bullying.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470612" start="20261217073000 +0800" stop="20261217080000 +0800">
+    <title lang="zh">Judy Justice</title>
+    <desc>A man sues his ex-girlfriend and her daughter after a contentious argument over dinner etiquette and money escalates into allegations of assault and a false arrest.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470612" start="20261217080000 +0800" stop="20261217090000 +0800">
+    <title lang="zh">CityNews at 6 Calgary</title>
+    <desc>Coverage of the latest local stories from the locations where they happen.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470612" start="20261217090000 +0800" stop="20261217093000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470612" start="20261217093000 +0800" stop="20261217100000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470612" start="20261217100000 +0800" stop="20261217110000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>Rex seeks help from Detective Sidney Scott to save his stranded and injured friends.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470612" start="20261217110000 +0800" stop="20261217130000 +0800">
+    <title lang="zh">Christmas Plus One</title>
+    <desc>Sisters Cara and Amy make a pact to find their soulmates by next Christmas.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470612" start="20261217130000 +0800" stop="20261217133500 +0800">
+    <title lang="zh">CityNews Tonight Calgary</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470612" start="20261217133500 +0800" stop="20261217143700 +0800">
+    <title lang="zh">Jimmy Kimmel Live!</title>
+    <desc>Actor Jack Black; actress Vanessa Kirby; Sara Niemietz sits in with The Cletones.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470612" start="20261217143700 +0800" stop="20261217150000 +0800">
+    <title lang="zh">Impractical Jokers</title>
+    <desc>Murr and Q are going on a trip down memory lane and watching extended never-been-seen-before clips from the last few years.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470612" start="20261217150000 +0800" stop="20261217153500 +0800">
+    <title lang="zh">CityNews Tonight Calgary</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470612" start="20261217153500 +0800" stop="20261217160000 +0800">
+    <title lang="zh">CityNews Tonight Calgary</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470612" start="20261217160000 +0800" stop="20261217170000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>When Charlie's estranged brother is accused of the death of his recent boxing opponent, Charlie and the team wrestle with the possibility of his guilt.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470612" start="20261217170000 +0800" stop="20261217173500 +0800">
+    <title lang="zh">CityNews Tonight Calgary</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470612" start="20261217173500 +0800" stop="20261217180000 +0800">
+    <title lang="zh">CityNews Tonight Calgary</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470612" start="20261217180000 +0800" stop="20261217190000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>When Superintendent Donovan transports an inmate, who happens to be his former partner, he finds himself confronting the past and caught up in a daring and dangerous escape.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470612" start="20261217190000 +0800" stop="20261217200000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>After a severed hand is found in a box of frozen cod, the team must uncover the identity of both the victim and the killer behind the grisly crime.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470612" start="20261217200000 +0800" stop="20261217203000 +0800">
+    <title lang="zh">CityNews Tonight Calgary</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470612" start="20261217203000 +0800" stop="20261217210000 +0800">
+    <title lang="zh">CityNews Tonight Calgary</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470612" start="20261217210000 +0800" stop="20261217213000 +0800">
+    <title lang="zh">CityNews Tonight Calgary</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470612" start="20261217213000 +0800" stop="20261217223000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>When Rex is accused of attacking a decorated former police officer, Charlie enlists the help of an unorthodox ally to uncover the truth in the hopes of restoring Rex's position on the team.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470612" start="20261217223000 +0800" stop="20261218000000 +0800">
+    <title lang="zh">Breakfast Television</title>
+    <desc>The latest in local news, weather, traffic, celebrity interviews and lifestyle trends.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470612" start="20261218000000 +0800" stop="20261218003000 +0800">
+    <title lang="zh">Adam's Law</title>
+    <desc>A bride says the caterer arrived late and failed to deliver promised food and services.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470612" start="20261218003000 +0800" stop="20261218010000 +0800">
+    <title lang="zh">Adam's Law</title>
+    <desc>From Judge Judy Sheindlin and her award-winning team of producers comes the future of courtroom TV in "Adam's Law." In a landmark moment in TV history, Judge Sheindlin passes the gavel to her son, Adam Levy.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470612" start="20261218010000 +0800" stop="20261218020000 +0800">
+    <title lang="zh">Let's Make a Deal</title>
+    <desc>Contestants in quirky costumes bargain with host Wayne Brady, trading for cash or mystery prizes.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470612" start="20261218020000 +0800" stop="20261218030000 +0800">
+    <title lang="zh">The Price Is Right</title>
+    <desc>Television's longest-running game show, featuring host Drew Carey, where audience members try to win cash and prizes.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470612" start="20261218030000 +0800" stop="20261218033000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470612" start="20261218033000 +0800" stop="20261218040000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470612" start="20261218040000 +0800" stop="20261218050000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>When the co-owner of a successful board game company is found dead of a snake bite, the team has to not only catch the killer, but also the deadly venomous snake that is still on the loose.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470612" start="20261218050000 +0800" stop="20261218060000 +0800">
+    <title lang="zh">General Hospital</title>
+    <desc>Sonny turns to Jason for help; Anna levels with Valentin; Brook Lynn receives a tempting offer; Carly tries to play peacemaker; Michael encourages Josslyn.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470612" start="20261218060000 +0800" stop="20261218063000 +0800">
+    <title lang="zh">Tribunal Justice</title>
+    <desc>A night of celebration ends in disaster when the birthday girl and 25 of her closest friends are stranded at a winery in Malibu; she sues the party-bus owner for thousands spent on ride-shares to get back home.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470612" start="20261218063000 +0800" stop="20261218070000 +0800">
+    <title lang="zh">Tribunal Justice</title>
+    <desc>An experienced roofer in Minnesota suspects he is a victim of fraud when an $8,000 insurance check goes into his clients' pockets instead of his own after he installs their brand-new roof.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470612" start="20261218070000 +0800" stop="20261218073000 +0800">
+    <title lang="zh">Judy Justice</title>
+    <desc>A 17-year-old pedestrian suffers severe injuries after being hit by a motorcycle; the teen sues for maximum damages, while the biker disputes liability and seeks compensation for vehicle repairs.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470612" start="20261218073000 +0800" stop="20261218080000 +0800">
+    <title lang="zh">Judy Justice</title>
+    <desc>A woman sues her sister after their pursuit to catch a cheating husband ends in a car crash and dueling damage claims.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470612" start="20261218080000 +0800" stop="20261218090000 +0800">
+    <title lang="zh">CityNews at 6 Calgary</title>
+    <desc>Coverage of the latest local stories from the locations where they happen.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470612" start="20261218090000 +0800" stop="20261218093000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470612" start="20261218093000 +0800" stop="20261218100000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470612" start="20261218100000 +0800" stop="20261218110000 +0800">
+    <title lang="zh">Bryan Adams &amp; Friends: A Great Big Holiday Jam</title>
+    <desc>A holiday party only Bryan Adams could throw, blending festive classics, timeless hits and surprise collaborations, with the intimacy of a front-row jam session.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470612" start="20261218110000 +0800" stop="20261218130000 +0800">
+    <title lang="zh">Destination Christmas</title>
+    <desc>A woman's vacation plans go disastrously wrong when she mistakenly winds up in St. John, Alaska, during Christmastime. However, things take a turn for the better when she meets a local man who sweeps her off her feet.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470612" start="20261218130000 +0800" stop="20261218133500 +0800">
+    <title lang="zh">CityNews Tonight Calgary</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470612" start="20261218133500 +0800" stop="20261218143700 +0800">
+    <title lang="zh">Jimmy Kimmel Live!</title>
+    <desc>Actress Viola Davis; actor Simu Liu; Wale performs; Sara Niemietz sits in with The Cletones.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470612" start="20261218143700 +0800" stop="20261218150000 +0800">
+    <title lang="zh">Impractical Jokers</title>
+    <desc>The Jokers steal America's babies at the mall; while they lie in wait trying to succeed in an impossible task, Sal, Q and Murr hash on some never before seen clips.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470612" start="20261218150000 +0800" stop="20261218153000 +0800">
+    <title lang="zh">CityNews Tonight Calgary</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470612" start="20261218153000 +0800" stop="20261218160000 +0800">
+    <title lang="zh">CityNews Tonight Calgary</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470612" start="20261218160000 +0800" stop="20261218170000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>After two killers escape from St John's Women's Penitentiary, the team is stymied in their attempts to capture the duo when their antics turn them into modern-day folk heroes.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470612" start="20261218170000 +0800" stop="20261218173000 +0800">
+    <title lang="zh">CityNews Tonight Calgary</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470612" start="20261218173000 +0800" stop="20261218180000 +0800">
+    <title lang="zh">CityNews Tonight Calgary</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470612" start="20261218180000 +0800" stop="20261218190000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>When Supt Donovan's journalism student daughter investigates the story behind a murder on her university campus, the team race to find the killer before someone else becomes the next victim.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470612" start="20261218190000 +0800" stop="20261218200000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>When an important trial is jeopardized after Sarah's testimony is challenged by a former rival in court, it's up to Charlie, Rex and the rest of the Major Crimes team to uncover new evidence to save the case before time runs out.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470612" start="20261218200000 +0800" stop="20261218203000 +0800">
+    <title lang="zh">CityNews Tonight Calgary</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470612" start="20261218203000 +0800" stop="20261218210000 +0800">
+    <title lang="zh">CityNews Tonight Calgary</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470612" start="20261218210000 +0800" stop="20261218213000 +0800">
+    <title lang="zh">CityNews Tonight Calgary</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470612" start="20261218213000 +0800" stop="20261218223000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>The maid-of-honor winds up dead after a bachelorette party; it's up to Charlie and Rex to untangle the events of the night.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470612" start="20261218223000 +0800" stop="20261219000000 +0800">
+    <title lang="zh">Breakfast Television</title>
+    <desc>An exciting look at "Dirty Dancing: The Musical"; Makeup rules worth breaking in 2027; How to bring a little vintage charm to your holiday celebrations.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470612" start="20261219000000 +0800" stop="20261220000000 +0800">
+    <title lang="zh">Adam's Law</title>
+    <desc>A master tenant says one of the tenants stopped paying after moving her wife in.</desc>
+    <date>2026-12-19</date>
+  </programme>
+<programme channel="470487" start="20261216000000 +0800" stop="20261216003000 +0800">
+    <title lang="zh">Adam's Law</title>
+    <desc>A video game console and a designer bag cost more than friendship.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470487" start="20261216003000 +0800" stop="20261216010000 +0800">
+    <title lang="zh">Adam's Law</title>
+    <desc>A grieving mother demands $5,000 from a caterer after paying $2,849 for her daughter's repast, saying he kept the leftover food and took advantage of her grief.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470487" start="20261216010000 +0800" stop="20261216020000 +0800">
+    <title lang="zh">Let's Make a Deal</title>
+    <desc>Contestants in quirky costumes bargain with host Wayne Brady, trading for cash or mystery prizes.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470487" start="20261216020000 +0800" stop="20261216030000 +0800">
+    <title lang="zh">The Price Is Right</title>
+    <desc>Television's longest-running game show, featuring host Drew Carey, where audience members try to win cash and prizes.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470487" start="20261216030000 +0800" stop="20261216033000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470487" start="20261216033000 +0800" stop="20261216040000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470487" start="20261216040000 +0800" stop="20261216050000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>When Jesse's sister contacts him for help, Jesse, Sarah and Rex head to Northern Ontario and find themselves in the middle of a deadly situation.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470487" start="20261216050000 +0800" stop="20261216060000 +0800">
+    <title lang="zh">General Hospital</title>
+    <desc>Tracy returns; Carly reassures Valentin; Ava asks Lucas for a favor; Emma and Trina put their plan in motion; Elizabeth cautions Isaiah.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470487" start="20261216060000 +0800" stop="20261216063000 +0800">
+    <title lang="zh">Tribunal Justice</title>
+    <desc>A man claims his neighbor brutally beat him and broke his leg in a dispute over a parking spot; the Good Samaritan neighbor is detained by police after being accused of brandishing a gun.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470487" start="20261216063000 +0800" stop="20261216070000 +0800">
+    <title lang="zh">Tribunal Justice</title>
+    <desc>An emotional support puppy dies after only three days with its new owner; a veteran Yorkie-Maltese breeder and the pet's owner argue over proper care and feeding of this delicate pet.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470487" start="20261216070000 +0800" stop="20261216073000 +0800">
+    <title lang="zh">Judy Justice</title>
+    <desc>The defendant denies spreading rumors of felony charges and countersues for harassment; incriminating video evidence comes into play.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470487" start="20261216073000 +0800" stop="20261216080000 +0800">
+    <title lang="zh">Judy Justice</title>
+    <desc>In part two, the plaintiff claims he worked 230 hours without pay and fronted his boss' expenses; she claims she never hired him.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470487" start="20261216080000 +0800" stop="20261216090000 +0800">
+    <title lang="zh">CityNews at 6 Edmonton</title>
+    <desc>Coverage of the latest local stories from the locations where they happen.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470487" start="20261216090000 +0800" stop="20261216093000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470487" start="20261216093000 +0800" stop="20261216100000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470487" start="20261216100000 +0800" stop="20261216110000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>An imprisoned killer forces the station into lockdown by taking a hostage and attempting escape.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470487" start="20261216110000 +0800" stop="20261216130000 +0800">
+    <title lang="zh">A Christmas to Savour</title>
+    <desc>A top chef falls for a handsome rival while on a holiday cooking getaway to regain her Christmas spirit.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470487" start="20261216130000 +0800" stop="20261216133500 +0800">
+    <title lang="zh">CityNews Tonight Edmonton</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470487" start="20261216133500 +0800" stop="20261216143700 +0800">
+    <title lang="zh">Jimmy Kimmel Live!</title>
+    <desc>Actor Robert Downey Jr.; actress Rhea Seehorn; Sara Niemietz sits in with The Cletones.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470487" start="20261216143700 +0800" stop="20261216150000 +0800">
+    <title lang="zh">Impractical Jokers</title>
+    <desc>Sal, Q and Murr flag down a Good Samaritan for help from their broken-down car, then impersonate corpses in a funeral home with Adam Ray.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470487" start="20261216150000 +0800" stop="20261216153000 +0800">
+    <title lang="zh">CityNews Tonight Edmonton</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470487" start="20261216153000 +0800" stop="20261216160000 +0800">
+    <title lang="zh">CityNews Tonight Edmonton</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470487" start="20261216160000 +0800" stop="20261216170000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>Rex seeks help from Detective Sidney Scott to save his stranded and injured friends.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470487" start="20261216170000 +0800" stop="20261216173000 +0800">
+    <title lang="zh">CityNews Tonight Edmonton</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470487" start="20261216173000 +0800" stop="20261216180000 +0800">
+    <title lang="zh">CityNews Tonight Edmonton</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470487" start="20261216180000 +0800" stop="20261216190000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>Charlie gets a break in a long-unsolved kidnapping case that has haunted him, but runs into trouble when the abductee refuses his help.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470487" start="20261216190000 +0800" stop="20261216200000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>Charlie and Rex sniff out the suspects when the Chief Superintendent of the St. John's Police Department dies at a popular restaurant and all signs point to poison.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470487" start="20261216200000 +0800" stop="20261216203000 +0800">
+    <title lang="zh">CityNews Tonight Edmonton</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470487" start="20261216203000 +0800" stop="20261216210000 +0800">
+    <title lang="zh">CityNews Tonight Edmonton</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470487" start="20261216210000 +0800" stop="20261216213000 +0800">
+    <title lang="zh">CityNews Tonight Edmonton</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470487" start="20261216213000 +0800" stop="20261216223000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>Charlie and Rex try to take down a car theft ring after one of the team is injured trying to stop a theft in progress.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470487" start="20261216223000 +0800" stop="20261217000000 +0800">
+    <title lang="zh">Breakfast Television</title>
+    <desc>The latest in local news, weather, traffic, celebrity interviews and lifestyle trends.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470487" start="20261217000000 +0800" stop="20261217003000 +0800">
+    <title lang="zh">Adam's Law</title>
+    <desc>From Judge Judy Sheindlin and her award-winning team of producers comes the future of courtroom TV in "Adam's Law." In a landmark moment in TV history, Judge Sheindlin passes the gavel to her son, Adam Levy.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470487" start="20261217003000 +0800" stop="20261217010000 +0800">
+    <title lang="zh">Adam's Law</title>
+    <desc>From Judge Judy Sheindlin and her award-winning team of producers comes the future of courtroom TV in "Adam's Law." In a landmark moment in TV history, Judge Sheindlin passes the gavel to her son, Adam Levy.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470487" start="20261217010000 +0800" stop="20261217020000 +0800">
+    <title lang="zh">Let's Make a Deal</title>
+    <desc>Contestants in quirky costumes bargain with host Wayne Brady, trading for cash or mystery prizes.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470487" start="20261217020000 +0800" stop="20261217030000 +0800">
+    <title lang="zh">The Price Is Right</title>
+    <desc>Television's longest-running game show, featuring host Drew Carey, where audience members try to win cash and prizes.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470487" start="20261217030000 +0800" stop="20261217033000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470487" start="20261217033000 +0800" stop="20261217040000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470487" start="20261217040000 +0800" stop="20261217050000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>When a young woman goes missing in The Barrens, suspicion turns to the woman's boyfriend; it's up to the team to uncover the truth behind her disappearance.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470487" start="20261217050000 +0800" stop="20261217060000 +0800">
+    <title lang="zh">General Hospital</title>
+    <desc>Jason is put on the spot; Joe has a warning for Trina; Serena gets suspicious; Jude lawyers up; Gio has news for Emma.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470487" start="20261217060000 +0800" stop="20261217063000 +0800">
+    <title lang="zh">Tribunal Justice</title>
+    <desc>A man must crawl in and out of his SUV hatchback because his new apartment's parking spot is too tiny to exit his vehicle normally; he cites his landlord's misrepresentation of apartment amenities as one of the reasons he stopped paying rent.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470487" start="20261217063000 +0800" stop="20261217070000 +0800">
+    <title lang="zh">Tribunal Justice</title>
+    <desc>A woman lets her friend borrow money to buy a puppy, but then holds the animal ransom until she is paid back, she claims her friend abandoned the animal.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470487" start="20261217070000 +0800" stop="20261217073000 +0800">
+    <title lang="zh">Judy Justice</title>
+    <desc>A Michigan teen, new to an Atlanta school, sues her 14-year-old classmate for 10,000 dollars in physical and emotional damages after a violent altercation; a shocking video of the fight sheds light on conflicting accusations of bullying.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470487" start="20261217073000 +0800" stop="20261217080000 +0800">
+    <title lang="zh">Judy Justice</title>
+    <desc>A man sues his ex-girlfriend and her daughter after a contentious argument over dinner etiquette and money escalates into allegations of assault and a false arrest.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470487" start="20261217080000 +0800" stop="20261217090000 +0800">
+    <title lang="zh">CityNews at 6 Edmonton</title>
+    <desc>Coverage of the latest local stories from the locations where they happen.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470487" start="20261217090000 +0800" stop="20261217093000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470487" start="20261217093000 +0800" stop="20261217100000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470487" start="20261217100000 +0800" stop="20261217110000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>Rex seeks help from Detective Sidney Scott to save his stranded and injured friends.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470487" start="20261217110000 +0800" stop="20261217130000 +0800">
+    <title lang="zh">Christmas Plus One</title>
+    <desc>Sisters Cara and Amy make a pact to find their soulmates by next Christmas.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470487" start="20261217130000 +0800" stop="20261217133500 +0800">
+    <title lang="zh">CityNews Tonight Edmonton</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470487" start="20261217133500 +0800" stop="20261217143700 +0800">
+    <title lang="zh">Jimmy Kimmel Live!</title>
+    <desc>Actor Jack Black; actress Vanessa Kirby; Sara Niemietz sits in with The Cletones.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470487" start="20261217143700 +0800" stop="20261217150000 +0800">
+    <title lang="zh">Impractical Jokers</title>
+    <desc>Sal, Q and Murr cause havoc by pretending to be terrible office receptionists, then try to convince strangers to join the line for a wacky pop-up event; but one Joker fails his mission and must travel through time to save the future.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470487" start="20261217150000 +0800" stop="20261217153000 +0800">
+    <title lang="zh">CityNews Tonight Edmonton</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470487" start="20261217153000 +0800" stop="20261217160000 +0800">
+    <title lang="zh">CityNews Tonight Edmonton</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470487" start="20261217160000 +0800" stop="20261217170000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>When Charlie's estranged brother is accused of the death of his recent boxing opponent, Charlie and the team wrestle with the possibility of his guilt.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470487" start="20261217170000 +0800" stop="20261217173000 +0800">
+    <title lang="zh">CityNews Tonight Edmonton</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470487" start="20261217173000 +0800" stop="20261217180000 +0800">
+    <title lang="zh">CityNews Tonight Edmonton</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470487" start="20261217180000 +0800" stop="20261217190000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>When Superintendent Donovan transports an inmate, who happens to be his former partner, he finds himself confronting the past and caught up in a daring and dangerous escape.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470487" start="20261217190000 +0800" stop="20261217200000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>After a severed hand is found in a box of frozen cod, the team must uncover the identity of both the victim and the killer behind the grisly crime.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470487" start="20261217200000 +0800" stop="20261217203000 +0800">
+    <title lang="zh">CityNews Tonight Edmonton</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470487" start="20261217203000 +0800" stop="20261217210000 +0800">
+    <title lang="zh">CityNews Tonight Edmonton</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470487" start="20261217210000 +0800" stop="20261217213000 +0800">
+    <title lang="zh">CityNews Tonight Edmonton</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470487" start="20261217213000 +0800" stop="20261217223000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>When Rex is accused of attacking a decorated former police officer, Charlie enlists the help of an unorthodox ally to uncover the truth in the hopes of restoring Rex's position on the team.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470487" start="20261217223000 +0800" stop="20261218000000 +0800">
+    <title lang="zh">Breakfast Television</title>
+    <desc>The latest in local news, weather, traffic, celebrity interviews and lifestyle trends.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470487" start="20261218000000 +0800" stop="20261219000000 +0800">
+    <title lang="zh">Adam's Law</title>
+    <desc>A bride says the caterer arrived late and failed to deliver promised food and services.</desc>
+    <date>2026-12-18</date>
+  </programme>
+<programme channel="470487" start="20261218000000 +0800" stop="20261218003000 +0800">
+    <title lang="zh">Adam's Law</title>
+    <desc>A bride says the caterer arrived late and failed to deliver promised food and services.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470487" start="20261218003000 +0800" stop="20261218010000 +0800">
+    <title lang="zh">Adam's Law</title>
+    <desc>From Judge Judy Sheindlin and her award-winning team of producers comes the future of courtroom TV in "Adam's Law." In a landmark moment in TV history, Judge Sheindlin passes the gavel to her son, Adam Levy.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470487" start="20261218010000 +0800" stop="20261218020000 +0800">
+    <title lang="zh">Let's Make a Deal</title>
+    <desc>Contestants in quirky costumes bargain with host Wayne Brady, trading for cash or mystery prizes.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470487" start="20261218020000 +0800" stop="20261218030000 +0800">
+    <title lang="zh">The Price Is Right</title>
+    <desc>Television's longest-running game show, featuring host Drew Carey, where audience members try to win cash and prizes.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470487" start="20261218030000 +0800" stop="20261218033000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470487" start="20261218033000 +0800" stop="20261218040000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470487" start="20261218040000 +0800" stop="20261218050000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>When the co-owner of a successful board game company is found dead of a snake bite, the team has to not only catch the killer, but also the deadly venomous snake that is still on the loose.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470487" start="20261218050000 +0800" stop="20261218060000 +0800">
+    <title lang="zh">General Hospital</title>
+    <desc>Sonny turns to Jason for help; Anna levels with Valentin; Brook Lynn receives a tempting offer; Carly tries to play peacemaker; Michael encourages Josslyn.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470487" start="20261218060000 +0800" stop="20261218063000 +0800">
+    <title lang="zh">Tribunal Justice</title>
+    <desc>A night of celebration ends in disaster when the birthday girl and 25 of her closest friends are stranded at a winery in Malibu; she sues the party-bus owner for thousands spent on ride-shares to get back home.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470487" start="20261218063000 +0800" stop="20261218070000 +0800">
+    <title lang="zh">Tribunal Justice</title>
+    <desc>An experienced roofer in Minnesota suspects he is a victim of fraud when an $8,000 insurance check goes into his clients' pockets instead of his own after he installs their brand-new roof.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470487" start="20261218070000 +0800" stop="20261218073000 +0800">
+    <title lang="zh">Judy Justice</title>
+    <desc>A 17-year-old pedestrian suffers severe injuries after being hit by a motorcycle; the teen sues for maximum damages, while the biker disputes liability and seeks compensation for vehicle repairs.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470487" start="20261218073000 +0800" stop="20261218080000 +0800">
+    <title lang="zh">Judy Justice</title>
+    <desc>A woman sues her sister after their pursuit to catch a cheating husband ends in a car crash and dueling damage claims.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470487" start="20261218080000 +0800" stop="20261218090000 +0800">
+    <title lang="zh">CityNews at 6 Edmonton</title>
+    <desc>Coverage of the latest local stories from the locations where they happen.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470487" start="20261218090000 +0800" stop="20261218093000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470487" start="20261218093000 +0800" stop="20261218100000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470487" start="20261218100000 +0800" stop="20261218110000 +0800">
+    <title lang="zh">Bryan Adams &amp; Friends: A Great Big Holiday Jam</title>
+    <desc>A holiday party only Bryan Adams could throw, blending festive classics, timeless hits and surprise collaborations, with the intimacy of a front-row jam session.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470487" start="20261218110000 +0800" stop="20261218130000 +0800">
+    <title lang="zh">Destination Christmas</title>
+    <desc>A woman's vacation plans go disastrously wrong when she mistakenly winds up in St. John, Alaska, during Christmastime. However, things take a turn for the better when she meets a local man who sweeps her off her feet.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470487" start="20261218130000 +0800" stop="20261218133500 +0800">
+    <title lang="zh">CityNews Tonight Edmonton</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470487" start="20261218133500 +0800" stop="20261218143700 +0800">
+    <title lang="zh">Jimmy Kimmel Live!</title>
+    <desc>Actress Viola Davis; actor Simu Liu; Wale performs; Sara Niemietz sits in with The Cletones.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470487" start="20261218143700 +0800" stop="20261218150000 +0800">
+    <title lang="zh">Impractical Jokers</title>
+    <desc>The guys win world's worst dad awards by teasing a fake kid trip and get caught taking crazy notes in a focus group, then one joker faces defeat in a punishment that leaves no happy customers.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470487" start="20261218150000 +0800" stop="20261218153000 +0800">
+    <title lang="zh">CityNews Tonight Edmonton</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470487" start="20261218153000 +0800" stop="20261218160000 +0800">
+    <title lang="zh">CityNews Tonight Edmonton</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470487" start="20261218160000 +0800" stop="20261218170000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>After two killers escape from St John's Women's Penitentiary, the team is stymied in their attempts to capture the duo when their antics turn them into modern-day folk heroes.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470487" start="20261218170000 +0800" stop="20261218173000 +0800">
+    <title lang="zh">CityNews Tonight Edmonton</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470487" start="20261218173000 +0800" stop="20261218180000 +0800">
+    <title lang="zh">CityNews Tonight Edmonton</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470487" start="20261218180000 +0800" stop="20261218190000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>When Supt Donovan's journalism student daughter investigates the story behind a murder on her university campus, the team race to find the killer before someone else becomes the next victim.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470487" start="20261218190000 +0800" stop="20261218200000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>When an important trial is jeopardized after Sarah's testimony is challenged by a former rival in court, it's up to Charlie, Rex and the rest of the Major Crimes team to uncover new evidence to save the case before time runs out.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470487" start="20261218200000 +0800" stop="20261218203000 +0800">
+    <title lang="zh">CityNews Tonight Edmonton</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470487" start="20261218203000 +0800" stop="20261218210000 +0800">
+    <title lang="zh">CityNews Tonight Edmonton</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470487" start="20261218210000 +0800" stop="20261218213000 +0800">
+    <title lang="zh">CityNews Tonight Edmonton</title>
+    <desc>Coverage of community stories and local news.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470487" start="20261218213000 +0800" stop="20261218223000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>The maid-of-honor winds up dead after a bachelorette party; it's up to Charlie and Rex to untangle the events of the night.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470487" start="20261218223000 +0800" stop="20261219000000 +0800">
+    <title lang="zh">Breakfast Television</title>
+    <desc>An exciting look at "Dirty Dancing: The Musical"; Makeup rules worth breaking in 2027; How to bring a little vintage charm to your holiday celebrations.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470487" start="20261219000000 +0800" stop="20261220000000 +0800">
+    <title lang="zh">Adam's Law</title>
+    <desc>A master tenant says one of the tenants stopped paying after moving her wife in.</desc>
+    <date>2026-12-19</date>
+  </programme>
+<programme channel="470911" start="20261216000000 +0800" stop="20261216010000 +0800">
+    <title lang="zh">The Price Is Right</title>
+    <desc>Television's longest-running game show, featuring host Drew Carey, where audience members try to win cash and prizes.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470911" start="20261216010000 +0800" stop="20261216013000 +0800">
+    <title lang="zh">Adam's Law</title>
+    <desc>A video game console and a designer bag cost more than friendship.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470911" start="20261216013000 +0800" stop="20261216020000 +0800">
+    <title lang="zh">Adam's Law</title>
+    <desc>A grieving mother demands $5,000 from a caterer after paying $2,849 for her daughter's repast, saying he kept the leftover food and took advantage of her grief.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470911" start="20261216020000 +0800" stop="20261216023000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470911" start="20261216023000 +0800" stop="20261216030000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470911" start="20261216030000 +0800" stop="20261216040000 +0800">
+    <title lang="zh">General Hospital</title>
+    <desc>Tracy returns; Carly reassures Valentin; Ava asks Lucas for a favor; Emma and Trina put their plan in motion; Elizabeth cautions Isaiah.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470911" start="20261216040000 +0800" stop="20261216050000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>When Jesse's sister contacts him for help, Jesse, Sarah and Rex head to Northern Ontario and find themselves in the middle of a deadly situation.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470911" start="20261216050000 +0800" stop="20261216053000 +0800">
+    <title lang="zh">Tribunal Justice</title>
+    <desc>A man claims his neighbor brutally beat him and broke his leg in a dispute over a parking spot; the Good Samaritan neighbor is detained by police after being accused of brandishing a gun.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470911" start="20261216053000 +0800" stop="20261216060000 +0800">
+    <title lang="zh">Tribunal Justice</title>
+    <desc>An emotional support puppy dies after only three days with its new owner; a veteran Yorkie-Maltese breeder and the pet's owner argue over proper care and feeding of this delicate pet.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470911" start="20261216060000 +0800" stop="20261216063000 +0800">
+    <title lang="zh">Judy Justice</title>
+    <desc>The defendant denies spreading rumors of felony charges and countersues for harassment; incriminating video evidence comes into play.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470911" start="20261216063000 +0800" stop="20261216070000 +0800">
+    <title lang="zh">Judy Justice</title>
+    <desc>In part two, the plaintiff claims he worked 230 hours without pay and fronted his boss' expenses; she claims she never hired him.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470911" start="20261216070000 +0800" stop="20261216080000 +0800">
+    <title lang="zh">CityNews at 6 Montreal</title>
+    <desc>Stay informed with the latest breaking news and headlines.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470911" start="20261216080000 +0800" stop="20261216083000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470911" start="20261216083000 +0800" stop="20261216090000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470911" start="20261216090000 +0800" stop="20261216110000 +0800">
+    <title lang="zh">A Christmas to Savour</title>
+    <desc>A top chef falls for a handsome rival while on a holiday cooking getaway to regain her Christmas spirit.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470911" start="20261216110000 +0800" stop="20261216120000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>An imprisoned killer forces the station into lockdown by taking a hostage and attempting escape.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470911" start="20261216120000 +0800" stop="20261216123500 +0800">
+    <title lang="zh">CityNews Tonight Montreal</title>
+    <desc>Stay informed with the latest breaking news and headlines.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470911" start="20261216123500 +0800" stop="20261216133700 +0800">
+    <title lang="zh">Jimmy Kimmel Live!</title>
+    <desc>Actor Robert Downey Jr.; actress Rhea Seehorn; Sara Niemietz sits in with The Cletones.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470911" start="20261216133700 +0800" stop="20261216140000 +0800">
+    <title lang="zh">Storage Wars</title>
+    <desc>Indio, Calif., proves to be fascinating for Dave; Brandi and Jarrod find the ultimate stash; Mary's locker misfires.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470911" start="20261216140000 +0800" stop="20261216143000 +0800">
+    <title lang="zh">CityNews Tonight Montreal</title>
+    <desc>Stay informed with the latest breaking news and headlines.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470911" start="20261216143000 +0800" stop="20261216150000 +0800">
+    <title lang="zh">CityNews Tonight Montreal</title>
+    <desc>Stay informed with the latest breaking news and headlines.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470911" start="20261216150000 +0800" stop="20261216160000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>Rex seeks help from Detective Sidney Scott to save his stranded and injured friends.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470911" start="20261216160000 +0800" stop="20261216163000 +0800">
+    <title lang="zh">CityNews Tonight Montreal</title>
+    <desc>Stay informed with the latest breaking news and headlines.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470911" start="20261216163000 +0800" stop="20261216170000 +0800">
+    <title lang="zh">CityNews Tonight Montreal</title>
+    <desc>Stay informed with the latest breaking news and headlines.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470911" start="20261216170000 +0800" stop="20261216180000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>Charlie gets a break in a long-unsolved kidnapping case that has haunted him, but runs into trouble when the abductee refuses his help.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470911" start="20261216180000 +0800" stop="20261216190000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>Charlie and Rex sniff out the suspects when the Chief Superintendent of the St. John's Police Department dies at a popular restaurant and all signs point to poison.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470911" start="20261216190000 +0800" stop="20261216193000 +0800">
+    <title lang="zh">CityNews Tonight Montreal</title>
+    <desc>Stay informed with the latest breaking news and headlines.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470911" start="20261216193000 +0800" stop="20261216200000 +0800">
+    <title lang="zh">CityNews Tonight Montreal</title>
+    <desc>Stay informed with the latest breaking news and headlines.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470911" start="20261216200000 +0800" stop="20261216203000 +0800">
+    <title lang="zh">CityNews Tonight Montreal</title>
+    <desc>Stay informed with the latest breaking news and headlines.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470911" start="20261216203000 +0800" stop="20261216213000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>Charlie and Rex try to take down a car theft ring after one of the team is injured trying to stop a theft in progress.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470911" start="20261216213000 +0800" stop="20261216230000 +0800">
+    <title lang="zh">Breakfast Television</title>
+    <desc>The latest in local news, weather, traffic, celebrity interviews and lifestyle trends.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470911" start="20261216230000 +0800" stop="20261217000000 +0800">
+    <title lang="zh">Let's Make a Deal</title>
+    <desc>Contestants in quirky costumes bargain with host Wayne Brady, trading for cash or mystery prizes.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470911" start="20261217000000 +0800" stop="20261217010000 +0800">
+    <title lang="zh">The Price Is Right</title>
+    <desc>Television's longest-running game show, featuring host Drew Carey, where audience members try to win cash and prizes.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470911" start="20261217010000 +0800" stop="20261217013000 +0800">
+    <title lang="zh">Adam's Law</title>
+    <desc>From Judge Judy Sheindlin and her award-winning team of producers comes the future of courtroom TV in "Adam's Law." In a landmark moment in TV history, Judge Sheindlin passes the gavel to her son, Adam Levy.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470911" start="20261217013000 +0800" stop="20261217020000 +0800">
+    <title lang="zh">Adam's Law</title>
+    <desc>From Judge Judy Sheindlin and her award-winning team of producers comes the future of courtroom TV in "Adam's Law." In a landmark moment in TV history, Judge Sheindlin passes the gavel to her son, Adam Levy.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470911" start="20261217020000 +0800" stop="20261217023000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470911" start="20261217023000 +0800" stop="20261217030000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470911" start="20261217030000 +0800" stop="20261217040000 +0800">
+    <title lang="zh">General Hospital</title>
+    <desc>Jason is put on the spot; Joe has a warning for Trina; Serena gets suspicious; Jude lawyers up; Gio has news for Emma.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470911" start="20261217040000 +0800" stop="20261217050000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>When a young woman goes missing in The Barrens, suspicion turns to the woman's boyfriend; it's up to the team to uncover the truth behind her disappearance.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470911" start="20261217050000 +0800" stop="20261217053000 +0800">
+    <title lang="zh">Tribunal Justice</title>
+    <desc>A man must crawl in and out of his SUV hatchback because his new apartment's parking spot is too tiny to exit his vehicle normally; he cites his landlord's misrepresentation of apartment amenities as one of the reasons he stopped paying rent.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470911" start="20261217053000 +0800" stop="20261217060000 +0800">
+    <title lang="zh">Tribunal Justice</title>
+    <desc>A woman lets her friend borrow money to buy a puppy, but then holds the animal ransom until she is paid back, she claims her friend abandoned the animal.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470911" start="20261217060000 +0800" stop="20261217063000 +0800">
+    <title lang="zh">Judy Justice</title>
+    <desc>A Michigan teen, new to an Atlanta school, sues her 14-year-old classmate for 10,000 dollars in physical and emotional damages after a violent altercation; a shocking video of the fight sheds light on conflicting accusations of bullying.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470911" start="20261217063000 +0800" stop="20261217070000 +0800">
+    <title lang="zh">Judy Justice</title>
+    <desc>A man sues his ex-girlfriend and her daughter after a contentious argument over dinner etiquette and money escalates into allegations of assault and a false arrest.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470911" start="20261217070000 +0800" stop="20261217080000 +0800">
+    <title lang="zh">CityNews at 6 Montreal</title>
+    <desc>Stay informed with the latest breaking news and headlines.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470911" start="20261217080000 +0800" stop="20261217083000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470911" start="20261217083000 +0800" stop="20261217090000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470911" start="20261217090000 +0800" stop="20261217110000 +0800">
+    <title lang="zh">Christmas Plus One</title>
+    <desc>Sisters Cara and Amy make a pact to find their soulmates by next Christmas.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470911" start="20261217110000 +0800" stop="20261217120000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>Rex seeks help from Detective Sidney Scott to save his stranded and injured friends.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470911" start="20261217120000 +0800" stop="20261217123500 +0800">
+    <title lang="zh">CityNews Tonight Montreal</title>
+    <desc>Stay informed with the latest breaking news and headlines.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470911" start="20261217123500 +0800" stop="20261217133700 +0800">
+    <title lang="zh">Jimmy Kimmel Live!</title>
+    <desc>Actor Jack Black; actress Vanessa Kirby; Sara Niemietz sits in with The Cletones.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470911" start="20261217133700 +0800" stop="20261217140000 +0800">
+    <title lang="zh">Storage Wars</title>
+    <desc>Mary bumps into some vintage art; Ivy adds to his stamp collection; Kenny once again faces his fears.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470911" start="20261217140000 +0800" stop="20261217143000 +0800">
+    <title lang="zh">CityNews Tonight Montreal</title>
+    <desc>Stay informed with the latest breaking news and headlines.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470911" start="20261217143000 +0800" stop="20261217150000 +0800">
+    <title lang="zh">CityNews Tonight Montreal</title>
+    <desc>Stay informed with the latest breaking news and headlines.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470911" start="20261217150000 +0800" stop="20261217160000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>When Charlie's estranged brother is accused of the death of his recent boxing opponent, Charlie and the team wrestle with the possibility of his guilt.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470911" start="20261217160000 +0800" stop="20261217163000 +0800">
+    <title lang="zh">CityNews Tonight Montreal</title>
+    <desc>Stay informed with the latest breaking news and headlines.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470911" start="20261217163000 +0800" stop="20261217170000 +0800">
+    <title lang="zh">CityNews Tonight Montreal</title>
+    <desc>Stay informed with the latest breaking news and headlines.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470911" start="20261217170000 +0800" stop="20261217180000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>When Superintendent Donovan transports an inmate, who happens to be his former partner, he finds himself confronting the past and caught up in a daring and dangerous escape.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470911" start="20261217180000 +0800" stop="20261217190000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>After a severed hand is found in a box of frozen cod, the team must uncover the identity of both the victim and the killer behind the grisly crime.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470911" start="20261217190000 +0800" stop="20261217193000 +0800">
+    <title lang="zh">CityNews Tonight Montreal</title>
+    <desc>Stay informed with the latest breaking news and headlines.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470911" start="20261217193000 +0800" stop="20261217200000 +0800">
+    <title lang="zh">CityNews Tonight Montreal</title>
+    <desc>Stay informed with the latest breaking news and headlines.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470911" start="20261217200000 +0800" stop="20261217203000 +0800">
+    <title lang="zh">CityNews Tonight Montreal</title>
+    <desc>Stay informed with the latest breaking news and headlines.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470911" start="20261217203000 +0800" stop="20261217213000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>When Rex is accused of attacking a decorated former police officer, Charlie enlists the help of an unorthodox ally to uncover the truth in the hopes of restoring Rex's position on the team.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470911" start="20261217213000 +0800" stop="20261217230000 +0800">
+    <title lang="zh">Breakfast Television</title>
+    <desc>The latest in local news, weather, traffic, celebrity interviews and lifestyle trends.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470911" start="20261217230000 +0800" stop="20261218000000 +0800">
+    <title lang="zh">Let's Make a Deal</title>
+    <desc>Contestants in quirky costumes bargain with host Wayne Brady, trading for cash or mystery prizes.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470911" start="20261218000000 +0800" stop="20261219000000 +0800">
+    <title lang="zh">The Price Is Right</title>
+    <desc>Television's longest-running game show, featuring host Drew Carey, where audience members try to win cash and prizes.</desc>
+    <date>2026-12-18</date>
+  </programme>
+<programme channel="470911" start="20261218000000 +0800" stop="20261218010000 +0800">
+    <title lang="zh">The Price Is Right</title>
+    <desc>Television's longest-running game show, featuring host Drew Carey, where audience members try to win cash and prizes.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470911" start="20261218010000 +0800" stop="20261218013000 +0800">
+    <title lang="zh">Adam's Law</title>
+    <desc>A bride says the caterer arrived late and failed to deliver promised food and services.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470911" start="20261218013000 +0800" stop="20261218020000 +0800">
+    <title lang="zh">Adam's Law</title>
+    <desc>From Judge Judy Sheindlin and her award-winning team of producers comes the future of courtroom TV in "Adam's Law." In a landmark moment in TV history, Judge Sheindlin passes the gavel to her son, Adam Levy.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470911" start="20261218020000 +0800" stop="20261218023000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470911" start="20261218023000 +0800" stop="20261218030000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470911" start="20261218030000 +0800" stop="20261218040000 +0800">
+    <title lang="zh">General Hospital</title>
+    <desc>Sonny turns to Jason for help; Anna levels with Valentin; Brook Lynn receives a tempting offer; Carly tries to play peacemaker; Michael encourages Josslyn.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470911" start="20261218040000 +0800" stop="20261218050000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>When the co-owner of a successful board game company is found dead of a snake bite, the team has to not only catch the killer, but also the deadly venomous snake that is still on the loose.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470911" start="20261218050000 +0800" stop="20261218053000 +0800">
+    <title lang="zh">Tribunal Justice</title>
+    <desc>A night of celebration ends in disaster when the birthday girl and 25 of her closest friends are stranded at a winery in Malibu; she sues the party-bus owner for thousands spent on ride-shares to get back home.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470911" start="20261218053000 +0800" stop="20261218060000 +0800">
+    <title lang="zh">Tribunal Justice</title>
+    <desc>An experienced roofer in Minnesota suspects he is a victim of fraud when an $8,000 insurance check goes into his clients' pockets instead of his own after he installs their brand-new roof.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470911" start="20261218060000 +0800" stop="20261218063000 +0800">
+    <title lang="zh">Judy Justice</title>
+    <desc>A 17-year-old pedestrian suffers severe injuries after being hit by a motorcycle; the teen sues for maximum damages, while the biker disputes liability and seeks compensation for vehicle repairs.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470911" start="20261218063000 +0800" stop="20261218070000 +0800">
+    <title lang="zh">Judy Justice</title>
+    <desc>A woman sues her sister after their pursuit to catch a cheating husband ends in a car crash and dueling damage claims.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470911" start="20261218070000 +0800" stop="20261218080000 +0800">
+    <title lang="zh">CityNews at 6 Montreal</title>
+    <desc>Stay informed with the latest breaking news and headlines.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470911" start="20261218080000 +0800" stop="20261218083000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470911" start="20261218083000 +0800" stop="20261218090000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470911" start="20261218090000 +0800" stop="20261218110000 +0800">
+    <title lang="zh">Destination Christmas</title>
+    <desc>A woman's vacation plans go disastrously wrong when she mistakenly winds up in St. John, Alaska, during Christmastime. However, things take a turn for the better when she meets a local man who sweeps her off her feet.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470911" start="20261218110000 +0800" stop="20261218120000 +0800">
+    <title lang="zh">Bryan Adams &amp; Friends: A Great Big Holiday Jam</title>
+    <desc>A holiday party only Bryan Adams could throw, blending festive classics, timeless hits and surprise collaborations, with the intimacy of a front-row jam session.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470911" start="20261218120000 +0800" stop="20261218123500 +0800">
+    <title lang="zh">CityNews Tonight Montreal</title>
+    <desc>Stay informed with the latest breaking news and headlines.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470911" start="20261218123500 +0800" stop="20261218133700 +0800">
+    <title lang="zh">Jimmy Kimmel Live!</title>
+    <desc>Actress Viola Davis; actor Simu Liu; Wale performs; Sara Niemietz sits in with The Cletones.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470911" start="20261218133700 +0800" stop="20261218140000 +0800">
+    <title lang="zh">Storage Wars</title>
+    <desc>The Gambler returns to form in Huntington Beach, Calif.; Rene gets on everyone's bad side; Mary finds her likeness lucrative; Ivy faces cloudy prospects.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470911" start="20261218140000 +0800" stop="20261218143000 +0800">
+    <title lang="zh">CityNews Tonight Montreal</title>
+    <desc>Stay informed with the latest breaking news and headlines.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470911" start="20261218143000 +0800" stop="20261218150000 +0800">
+    <title lang="zh">CityNews Tonight Montreal</title>
+    <desc>Stay informed with the latest breaking news and headlines.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470911" start="20261218150000 +0800" stop="20261218160000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>After two killers escape from St John's Women's Penitentiary, the team is stymied in their attempts to capture the duo when their antics turn them into modern-day folk heroes.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470911" start="20261218160000 +0800" stop="20261218163000 +0800">
+    <title lang="zh">CityNews Tonight Montreal</title>
+    <desc>Stay informed with the latest breaking news and headlines.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470911" start="20261218163000 +0800" stop="20261218170000 +0800">
+    <title lang="zh">CityNews Tonight Montreal</title>
+    <desc>Stay informed with the latest breaking news and headlines.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470911" start="20261218170000 +0800" stop="20261218180000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>When Supt Donovan's journalism student daughter investigates the story behind a murder on her university campus, the team race to find the killer before someone else becomes the next victim.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470911" start="20261218180000 +0800" stop="20261218190000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>When an important trial is jeopardized after Sarah's testimony is challenged by a former rival in court, it's up to Charlie, Rex and the rest of the Major Crimes team to uncover new evidence to save the case before time runs out.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470911" start="20261218190000 +0800" stop="20261218193000 +0800">
+    <title lang="zh">CityNews Tonight Montreal</title>
+    <desc>Stay informed with the latest breaking news and headlines.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470911" start="20261218193000 +0800" stop="20261218200000 +0800">
+    <title lang="zh">CityNews Tonight Montreal</title>
+    <desc>Stay informed with the latest breaking news and headlines.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470911" start="20261218200000 +0800" stop="20261218203000 +0800">
+    <title lang="zh">CityNews Tonight Montreal</title>
+    <desc>Stay informed with the latest breaking news and headlines.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470911" start="20261218203000 +0800" stop="20261218213000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>The maid-of-honor winds up dead after a bachelorette party; it's up to Charlie and Rex to untangle the events of the night.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470911" start="20261218213000 +0800" stop="20261218230000 +0800">
+    <title lang="zh">Breakfast Television</title>
+    <desc>An exciting look at "Dirty Dancing: The Musical"; Makeup rules worth breaking in 2027; How to bring a little vintage charm to your holiday celebrations.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470911" start="20261218230000 +0800" stop="20261219000000 +0800">
+    <title lang="zh">Let's Make a Deal</title>
+    <desc>Contestants in quirky costumes bargain with host Wayne Brady, trading for cash or mystery prizes.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470911" start="20261219000000 +0800" stop="20261220000000 +0800">
+    <title lang="zh">The Price Is Right</title>
+    <desc>Television's longest-running game show, featuring host Drew Carey, where audience members try to win cash and prizes.</desc>
+    <date>2026-12-19</date>
+  </programme>
+<programme channel="470862" start="20261216000000 +0800" stop="20261216010000 +0800">
+    <title lang="zh">The Price Is Right</title>
+    <desc>Television's longest-running game show, featuring host Drew Carey, where audience members try to win cash and prizes.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470862" start="20261216010000 +0800" stop="20261216013000 +0800">
+    <title lang="zh">Adam's Law</title>
+    <desc>A video game console and a designer bag cost more than friendship.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470862" start="20261216013000 +0800" stop="20261216020000 +0800">
+    <title lang="zh">Adam's Law</title>
+    <desc>A grieving mother demands $5,000 from a caterer after paying $2,849 for her daughter's repast, saying he kept the leftover food and took advantage of her grief.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470862" start="20261216020000 +0800" stop="20261216023000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470862" start="20261216023000 +0800" stop="20261216030000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470862" start="20261216030000 +0800" stop="20261216040000 +0800">
+    <title lang="zh">General Hospital</title>
+    <desc>Tracy returns; Carly reassures Valentin; Ava asks Lucas for a favor; Emma and Trina put their plan in motion; Elizabeth cautions Isaiah.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470862" start="20261216040000 +0800" stop="20261216043000 +0800">
+    <title lang="zh">Tribunal Justice</title>
+    <desc>A man claims his neighbor brutally beat him and broke his leg in a dispute over a parking spot; the Good Samaritan neighbor is detained by police after being accused of brandishing a gun.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470862" start="20261216043000 +0800" stop="20261216050000 +0800">
+    <title lang="zh">Tribunal Justice</title>
+    <desc>An emotional support puppy dies after only three days with its new owner; a veteran Yorkie-Maltese breeder and the pet's owner argue over proper care and feeding of this delicate pet.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470862" start="20261216050000 +0800" stop="20261216053000 +0800">
+    <title lang="zh">Judy Justice</title>
+    <desc>The defendant denies spreading rumors of felony charges and countersues for harassment; incriminating video evidence comes into play.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470862" start="20261216053000 +0800" stop="20261216060000 +0800">
+    <title lang="zh">Judy Justice</title>
+    <desc>In part two, the plaintiff claims he worked 230 hours without pay and fronted his boss' expenses; she claims she never hired him.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470862" start="20261216060000 +0800" stop="20261216070000 +0800">
+    <title lang="zh">CityNews at 5 Toronto</title>
+    <desc>Coverage of the day's top news stories.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470862" start="20261216070000 +0800" stop="20261216080000 +0800">
+    <title lang="zh">CityNews at 6 Toronto</title>
+    <desc>Coverage of the day's top news stories.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470862" start="20261216080000 +0800" stop="20261216083000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470862" start="20261216083000 +0800" stop="20261216090000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470862" start="20261216090000 +0800" stop="20261216110000 +0800">
+    <title lang="zh">A Christmas to Savour</title>
+    <desc>A top chef falls for a handsome rival while on a holiday cooking getaway to regain her Christmas spirit.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470862" start="20261216110000 +0800" stop="20261216120000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>An imprisoned killer forces the station into lockdown by taking a hostage and attempting escape.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470862" start="20261216120000 +0800" stop="20261216123500 +0800">
+    <title lang="zh">CityNews Tonight Toronto</title>
+    <desc>Coverage of the day's top news stories.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470862" start="20261216123500 +0800" stop="20261216133700 +0800">
+    <title lang="zh">Jimmy Kimmel Live!</title>
+    <desc>Actor Robert Downey Jr.; actress Rhea Seehorn; Sara Niemietz sits in with The Cletones.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470862" start="20261216133700 +0800" stop="20261216140000 +0800">
+    <title lang="zh">Storage Wars</title>
+    <desc>Mary finally locates a vintage goodie in El Monte, Calif.; Ivy uncovers decades-old family fun; Darrell revisits a childhood pastime.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470862" start="20261216140000 +0800" stop="20261216150000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>When Jesse's sister contacts him for help, Jesse, Sarah and Rex head to Northern Ontario and find themselves in the middle of a deadly situation.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470862" start="20261216150000 +0800" stop="20261216160000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>Rex seeks help from Detective Sidney Scott to save his stranded and injured friends.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470862" start="20261216160000 +0800" stop="20261216170000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>Charlie's Aunt Miranda and her friends are caught investigating an investment fraud scheme, so it's up to Charlie and Rex to get to the source of the fraud.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470862" start="20261216170000 +0800" stop="20261216180000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>Charlie gets a break in a long-unsolved kidnapping case that has haunted him, but runs into trouble when the abductee refuses his help.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470862" start="20261216180000 +0800" stop="20261216183000 +0800">
+    <title lang="zh">CityNews Tonight Toronto</title>
+    <desc>Coverage of the day's top news stories.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470862" start="20261216183000 +0800" stop="20261216190000 +0800">
+    <title lang="zh">CityNews Tonight Toronto</title>
+    <desc>Coverage of the day's top news stories.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470862" start="20261216190000 +0800" stop="20261216213000 +0800">
+    <title lang="zh">Breakfast Television Toronto</title>
+    <desc>The latest in local news, weather and traffic, as well as celebrity interviews and lifestyle trends.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470862" start="20261216213000 +0800" stop="20261216230000 +0800">
+    <title lang="zh">Breakfast Television</title>
+    <desc>The latest in local news, weather, traffic, celebrity interviews and lifestyle trends.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470862" start="20261216230000 +0800" stop="20261217000000 +0800">
+    <title lang="zh">Let's Make a Deal</title>
+    <desc>Contestants in quirky costumes bargain with host Wayne Brady, trading for cash or mystery prizes.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="470862" start="20261217000000 +0800" stop="20261217010000 +0800">
+    <title lang="zh">The Price Is Right</title>
+    <desc>Television's longest-running game show, featuring host Drew Carey, where audience members try to win cash and prizes.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470862" start="20261217010000 +0800" stop="20261217013000 +0800">
+    <title lang="zh">Adam's Law</title>
+    <desc>From Judge Judy Sheindlin and her award-winning team of producers comes the future of courtroom TV in "Adam's Law." In a landmark moment in TV history, Judge Sheindlin passes the gavel to her son, Adam Levy.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470862" start="20261217013000 +0800" stop="20261217020000 +0800">
+    <title lang="zh">Adam's Law</title>
+    <desc>From Judge Judy Sheindlin and her award-winning team of producers comes the future of courtroom TV in "Adam's Law." In a landmark moment in TV history, Judge Sheindlin passes the gavel to her son, Adam Levy.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470862" start="20261217020000 +0800" stop="20261217023000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470862" start="20261217023000 +0800" stop="20261217030000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470862" start="20261217030000 +0800" stop="20261217040000 +0800">
+    <title lang="zh">General Hospital</title>
+    <desc>Jason is put on the spot; Joe has a warning for Trina; Serena gets suspicious; Jude lawyers up; Gio has news for Emma.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470862" start="20261217040000 +0800" stop="20261217043000 +0800">
+    <title lang="zh">Tribunal Justice</title>
+    <desc>A man must crawl in and out of his SUV hatchback because his new apartment's parking spot is too tiny to exit his vehicle normally; he cites his landlord's misrepresentation of apartment amenities as one of the reasons he stopped paying rent.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470862" start="20261217043000 +0800" stop="20261217050000 +0800">
+    <title lang="zh">Tribunal Justice</title>
+    <desc>A woman lets her friend borrow money to buy a puppy, but then holds the animal ransom until she is paid back, she claims her friend abandoned the animal.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470862" start="20261217050000 +0800" stop="20261217053000 +0800">
+    <title lang="zh">Judy Justice</title>
+    <desc>A Michigan teen, new to an Atlanta school, sues her 14-year-old classmate for 10,000 dollars in physical and emotional damages after a violent altercation; a shocking video of the fight sheds light on conflicting accusations of bullying.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470862" start="20261217053000 +0800" stop="20261217060000 +0800">
+    <title lang="zh">Judy Justice</title>
+    <desc>A man sues his ex-girlfriend and her daughter after a contentious argument over dinner etiquette and money escalates into allegations of assault and a false arrest.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470862" start="20261217060000 +0800" stop="20261217070000 +0800">
+    <title lang="zh">CityNews at 5 Toronto</title>
+    <desc>Coverage of the day's top news stories.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470862" start="20261217070000 +0800" stop="20261217080000 +0800">
+    <title lang="zh">CityNews at 6 Toronto</title>
+    <desc>Coverage of the day's top news stories.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470862" start="20261217080000 +0800" stop="20261217083000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470862" start="20261217083000 +0800" stop="20261217090000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470862" start="20261217090000 +0800" stop="20261217110000 +0800">
+    <title lang="zh">Christmas Plus One</title>
+    <desc>Sisters Cara and Amy make a pact to find their soulmates by next Christmas.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470862" start="20261217110000 +0800" stop="20261217120000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>Rex seeks help from Detective Sidney Scott to save his stranded and injured friends.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470862" start="20261217120000 +0800" stop="20261217123500 +0800">
+    <title lang="zh">CityNews Tonight Toronto</title>
+    <desc>Coverage of the day's top news stories.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470862" start="20261217123500 +0800" stop="20261217133700 +0800">
+    <title lang="zh">Jimmy Kimmel Live!</title>
+    <desc>Actor Jack Black; actress Vanessa Kirby; Sara Niemietz sits in with The Cletones.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470862" start="20261217133700 +0800" stop="20261217140000 +0800">
+    <title lang="zh">Storage Wars</title>
+    <desc>Jarrod locates the party locker he has always wanted; Rene finds a new mobile business opportunity; Ivy's footwear makes a big impact.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470862" start="20261217140000 +0800" stop="20261217150000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>When a young woman goes missing in The Barrens, suspicion turns to the woman's boyfriend; it's up to the team to uncover the truth behind her disappearance.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470862" start="20261217150000 +0800" stop="20261217160000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>When Charlie's estranged brother is accused of the death of his recent boxing opponent, Charlie and the team wrestle with the possibility of his guilt.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470862" start="20261217160000 +0800" stop="20261217170000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>Charlie and Rex sniff out the suspects when the Chief Superintendent of the St. John's Police Department dies at a popular restaurant and all signs point to poison.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470862" start="20261217170000 +0800" stop="20261217180000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>When Superintendent Donovan transports an inmate, who happens to be his former partner, he finds himself confronting the past and caught up in a daring and dangerous escape.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470862" start="20261217180000 +0800" stop="20261217183000 +0800">
+    <title lang="zh">CityNews Tonight Toronto</title>
+    <desc>Coverage of the day's top news stories.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470862" start="20261217183000 +0800" stop="20261217190000 +0800">
+    <title lang="zh">CityNews Tonight Toronto</title>
+    <desc>Coverage of the day's top news stories.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470862" start="20261217190000 +0800" stop="20261217213000 +0800">
+    <title lang="zh">Breakfast Television Toronto</title>
+    <desc>The latest in local news, weather and traffic, as well as celebrity interviews and lifestyle trends.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470862" start="20261217213000 +0800" stop="20261217230000 +0800">
+    <title lang="zh">Breakfast Television</title>
+    <desc>The latest in local news, weather, traffic, celebrity interviews and lifestyle trends.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470862" start="20261217230000 +0800" stop="20261218000000 +0800">
+    <title lang="zh">Let's Make a Deal</title>
+    <desc>Contestants in quirky costumes bargain with host Wayne Brady, trading for cash or mystery prizes.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="470862" start="20261218000000 +0800" stop="20261219000000 +0800">
+    <title lang="zh">The Price Is Right</title>
+    <desc>Television's longest-running game show, featuring host Drew Carey, where audience members try to win cash and prizes.</desc>
+    <date>2026-12-18</date>
+  </programme>
+<programme channel="470862" start="20261218000000 +0800" stop="20261218010000 +0800">
+    <title lang="zh">The Price Is Right</title>
+    <desc>Television's longest-running game show, featuring host Drew Carey, where audience members try to win cash and prizes.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470862" start="20261218010000 +0800" stop="20261218013000 +0800">
+    <title lang="zh">Adam's Law</title>
+    <desc>A bride says the caterer arrived late and failed to deliver promised food and services.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470862" start="20261218013000 +0800" stop="20261218020000 +0800">
+    <title lang="zh">Adam's Law</title>
+    <desc>From Judge Judy Sheindlin and her award-winning team of producers comes the future of courtroom TV in "Adam's Law." In a landmark moment in TV history, Judge Sheindlin passes the gavel to her son, Adam Levy.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470862" start="20261218020000 +0800" stop="20261218023000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470862" start="20261218023000 +0800" stop="20261218030000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470862" start="20261218030000 +0800" stop="20261218040000 +0800">
+    <title lang="zh">General Hospital</title>
+    <desc>Sonny turns to Jason for help; Anna levels with Valentin; Brook Lynn receives a tempting offer; Carly tries to play peacemaker; Michael encourages Josslyn.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470862" start="20261218040000 +0800" stop="20261218043000 +0800">
+    <title lang="zh">Tribunal Justice</title>
+    <desc>A night of celebration ends in disaster when the birthday girl and 25 of her closest friends are stranded at a winery in Malibu; she sues the party-bus owner for thousands spent on ride-shares to get back home.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470862" start="20261218043000 +0800" stop="20261218050000 +0800">
+    <title lang="zh">Tribunal Justice</title>
+    <desc>An experienced roofer in Minnesota suspects he is a victim of fraud when an $8,000 insurance check goes into his clients' pockets instead of his own after he installs their brand-new roof.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470862" start="20261218050000 +0800" stop="20261218053000 +0800">
+    <title lang="zh">Judy Justice</title>
+    <desc>A 17-year-old pedestrian suffers severe injuries after being hit by a motorcycle; the teen sues for maximum damages, while the biker disputes liability and seeks compensation for vehicle repairs.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470862" start="20261218053000 +0800" stop="20261218060000 +0800">
+    <title lang="zh">Judy Justice</title>
+    <desc>A woman sues her sister after their pursuit to catch a cheating husband ends in a car crash and dueling damage claims.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470862" start="20261218060000 +0800" stop="20261218070000 +0800">
+    <title lang="zh">CityNews at 5 Toronto</title>
+    <desc>Coverage of the day's top news stories.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470862" start="20261218070000 +0800" stop="20261218080000 +0800">
+    <title lang="zh">CityNews at 6 Toronto</title>
+    <desc>Coverage of the day's top news stories.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470862" start="20261218080000 +0800" stop="20261218083000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470862" start="20261218083000 +0800" stop="20261218090000 +0800">
+    <title lang="zh">Family Feud</title>
+    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470862" start="20261218090000 +0800" stop="20261218110000 +0800">
+    <title lang="zh">Destination Christmas</title>
+    <desc>A woman's vacation plans go disastrously wrong when she mistakenly winds up in St. John, Alaska, during Christmastime. However, things take a turn for the better when she meets a local man who sweeps her off her feet.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470862" start="20261218110000 +0800" stop="20261218120000 +0800">
+    <title lang="zh">Bryan Adams &amp; Friends: A Great Big Holiday Jam</title>
+    <desc>A holiday party only Bryan Adams could throw, blending festive classics, timeless hits and surprise collaborations, with the intimacy of a front-row jam session.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470862" start="20261218120000 +0800" stop="20261218123500 +0800">
+    <title lang="zh">CityNews Tonight Toronto</title>
+    <desc>Coverage of the day's top news stories.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470862" start="20261218123500 +0800" stop="20261218133700 +0800">
+    <title lang="zh">Jimmy Kimmel Live!</title>
+    <desc>Actress Viola Davis; actor Simu Liu; Wale performs; Sara Niemietz sits in with The Cletones.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470862" start="20261218133700 +0800" stop="20261218140000 +0800">
+    <title lang="zh">Storage Wars</title>
+    <desc>Ivy finagles some vintage outdoor accessories; Dave is subjected to an unexpected audit; Emily's departure spoils a buyer's day.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470862" start="20261218140000 +0800" stop="20261218150000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>When the co-owner of a successful board game company is found dead of a snake bite, the team has to not only catch the killer, but also the deadly venomous snake that is still on the loose.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470862" start="20261218150000 +0800" stop="20261218160000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>After two killers escape from St John's Women's Penitentiary, the team is stymied in their attempts to capture the duo when their antics turn them into modern-day folk heroes.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470862" start="20261218160000 +0800" stop="20261218170000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>After a severed hand is found in a box of frozen cod, the team must uncover the identity of both the victim and the killer behind the grisly crime.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470862" start="20261218170000 +0800" stop="20261218180000 +0800">
+    <title lang="zh">Hudson &amp; Rex</title>
+    <desc>When Supt Donovan's journalism student daughter investigates the story behind a murder on her university campus, the team race to find the killer before someone else becomes the next victim.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470862" start="20261218180000 +0800" stop="20261218183000 +0800">
+    <title lang="zh">CityNews Tonight Toronto</title>
+    <desc>Coverage of the day's top news stories.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470862" start="20261218183000 +0800" stop="20261218190000 +0800">
+    <title lang="zh">CityNews Tonight Toronto</title>
+    <desc>Coverage of the day's top news stories.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470862" start="20261218190000 +0800" stop="20261218213000 +0800">
+    <title lang="zh">Breakfast Television Toronto</title>
+    <desc>The latest in local news, weather and traffic, as well as celebrity interviews and lifestyle trends.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470862" start="20261218213000 +0800" stop="20261218230000 +0800">
+    <title lang="zh">Breakfast Television</title>
+    <desc>An exciting look at "Dirty Dancing: The Musical"; Makeup rules worth breaking in 2027; How to bring a little vintage charm to your holiday celebrations.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470862" start="20261218230000 +0800" stop="20261219000000 +0800">
+    <title lang="zh">Let's Make a Deal</title>
+    <desc>Contestants in quirky costumes bargain with host Wayne Brady, trading for cash or mystery prizes.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="470862" start="20261219000000 +0800" stop="20261220000000 +0800">
+    <title lang="zh">The Price Is Right</title>
+    <desc>Television's longest-running game show, featuring host Drew Carey, where audience members try to win cash and prizes.</desc>
+    <date>2026-12-19</date>
+  </programme>
+<programme channel="369786" start="20261216005500 +0800" stop="20261216014000 +0800">
+    <title lang="zh">BEL-AIR S2</title>
+    <desc>Will struggles on his new basketball team but is nominated for a leadership award at Bel-Air Academy, causing friction with Carlton.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216014000 +0800" stop="20261216015000 +0800">
+    <title lang="zh">BEN 10 S3</title>
+    <desc>When Kevin convinces Steam Smythe to adopt a modern approach in fighting Ben, our young hero must resort to old-fashioned thinking to save the day.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216015000 +0800" stop="20261216020500 +0800">
+    <title lang="zh">BEN 10 S3</title>
+    <desc>Ben and Gwen's social media battle with Kevin 11 quickly escalates into an all-out war in real life.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216020500 +0800" stop="20261216022700 +0800">
+    <title lang="zh">THE LIFE &amp; TIMES OF JUNIPER LEE S3</title>
+    <desc>Juniper and the gang have a slumber party, but an uninvited guest drops by.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216022700 +0800" stop="20261216024900 +0800">
+    <title lang="zh">THE LIFE &amp; TIMES OF JUNIPER LEE S3</title>
+    <desc>An evil Te Xuan Ze escapes imprisonment, and Ah Mah and June must stop him before he takes over the entire realm of magic.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216024900 +0800" stop="20261216031500 +0800">
+    <title lang="zh">THE LIFE &amp; TIMES OF JUNIPER LEE S3</title>
+    <desc>Boomfist returns to thwart a league of escaped comic book bad guys.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216031500 +0800" stop="20261216034500 +0800">
+    <title lang="zh">THE PAPER S1</title>
+    <desc>Ned starts slowly with his volunteer crew until Esmeralda forces them to scramble for stories.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216034500 +0800" stop="20261216043500 +0800">
+    <title lang="zh">BEL-AIR S2</title>
+    <desc>Will struggles on his new basketball team but is nominated for a leadership award at Bel-Air Academy, causing friction with Carlton.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216043500 +0800" stop="20261216044700 +0800">
+    <title lang="zh">SQUIRREL BOY S2</title>
+    <desc>Rodney and Mr. J get stuck in a lifeboat together. 'Nuff said.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216044700 +0800" stop="20261216045900 +0800">
+    <title lang="zh">SQUIRREL BOY S2</title>
+    <desc>Butch, the bully squirrel from the park, takes up residence in the Johnson house.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216045900 +0800" stop="20261216051100 +0800">
+    <title lang="zh">SQUIRREL BOY S2</title>
+    <desc>Perplexed by Martha's strange behavior, Rodney and Andy stow away on the ice cream truck of the all-knowing Sludgy Dave hoping to learn from his sage like ways.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216051100 +0800" stop="20261216053000 +0800">
+    <title lang="zh">SQUIRREL BOY S2</title>
+    <desc>Andy and Rodney go to the neighbor's to complain about the Crazy Dog.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216053000 +0800" stop="20261216054000 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Oscar pretends to lose his last baby tooth.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216054000 +0800" stop="20261216055000 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Oscar and Hedgehog help a monster get over her stage fright.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216055000 +0800" stop="20261216060000 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Lucy spends a day doing mysterious activities.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216060000 +0800" stop="20261216062000 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Oscar and Hedgehog try to make a special towel.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216062000 +0800" stop="20261216064600 +0800">
+    <title lang="zh">CRASHBOX S2</title>
+    <desc>An outrageously insane new game show of puzzles and brainteasers for kids to play on television.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216064600 +0800" stop="20261216072000 +0800">
+    <title lang="zh">CRASHBOX S2</title>
+    <desc>An outrageously insane new game show of puzzles and brainteasers for kids to play on television.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216072000 +0800" stop="20261216074200 +0800">
+    <title lang="zh">THE LIFE &amp; TIMES OF JUNIPER LEE S3</title>
+    <desc>Juniper and the gang have a slumber party, but an uninvited guest drops by.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216074200 +0800" stop="20261216080400 +0800">
+    <title lang="zh">THE LIFE &amp; TIMES OF JUNIPER LEE S3</title>
+    <desc>An evil Te Xuan Ze escapes imprisonment, and Ah Mah and June must stop him before he takes over the entire realm of magic.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216080400 +0800" stop="20261216083500 +0800">
+    <title lang="zh">THE LIFE &amp; TIMES OF JUNIPER LEE S3</title>
+    <desc>Boomfist returns to thwart a league of escaped comic book bad guys.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216083500 +0800" stop="20261216084700 +0800">
+    <title lang="zh">SQUIRREL BOY S2</title>
+    <desc>Rodney and Mr. J get stuck in a lifeboat together. 'Nuff said.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216084700 +0800" stop="20261216085900 +0800">
+    <title lang="zh">SQUIRREL BOY S2</title>
+    <desc>Butch, the bully squirrel from the park, takes up residence in the Johnson house.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216085900 +0800" stop="20261216091100 +0800">
+    <title lang="zh">SQUIRREL BOY S2</title>
+    <desc>Perplexed by Martha's strange behavior, Rodney and Andy stow away on the ice cream truck of the all-knowing Sludgy Dave hoping to learn from his sage like ways.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216091100 +0800" stop="20261216093000 +0800">
+    <title lang="zh">SQUIRREL BOY S2</title>
+    <desc>Andy and Rodney go to the neighbor's to complain about the Crazy Dog.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216093000 +0800" stop="20261216100000 +0800">
+    <title lang="zh">THE PAPER S1</title>
+    <desc>Ned starts slowly with his volunteer crew until Esmeralda forces them to scramble for stories.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216100000 +0800" stop="20261216101000 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Oscar pretends to lose his last baby tooth.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216101000 +0800" stop="20261216102000 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Oscar and Hedgehog help a monster get over her stage fright.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216102000 +0800" stop="20261216103000 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Lucy spends a day doing mysterious activities.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216103000 +0800" stop="20261216105000 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Oscar and Hedgehog try to make a special towel.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216105000 +0800" stop="20261216110000 +0800">
+    <title lang="zh">BEN 10 S3</title>
+    <desc>When Kevin convinces Steam Smythe to adopt a modern approach in fighting Ben, our young hero must resort to old-fashioned thinking to save the day.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216110000 +0800" stop="20261216112000 +0800">
+    <title lang="zh">BEN 10 S3</title>
+    <desc>Ben and Gwen's social media battle with Kevin 11 quickly escalates into an all-out war in real life.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216112000 +0800" stop="20261216130500 +0800">
+    <title lang="zh">HOW TO TRAIN YOUR DRAGON 2</title>
+    <desc>It's been five years since Hiccup and Toothless successfully united dragons and vikings on the island of Berk.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216130500 +0800" stop="20261216150000 +0800">
+    <title lang="zh">GREEN LANTERN</title>
+    <desc>A test pilot is bestowed with superhero powers and is tasked with keeping peace within the universe. Ryan Reynolds in the “Green Lantern.”.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216150000 +0800" stop="20261216152200 +0800">
+    <title lang="zh">THE LIFE &amp; TIMES OF JUNIPER LEE S3</title>
+    <desc>Ah Mah is magically turned into a child. She and June must fight side by side to turn her back.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216152200 +0800" stop="20261216154400 +0800">
+    <title lang="zh">THE LIFE &amp; TIMES OF JUNIPER LEE S3</title>
+    <desc>Juniper disappears and it falls on Ray Ray to take charge, find his sister and save the world.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216154400 +0800" stop="20261216161500 +0800">
+    <title lang="zh">THE LIFE &amp; TIMES OF JUNIPER LEE S3</title>
+    <desc>Something is turning all the monsters in Orchid bay into freoscious beasts.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216161500 +0800" stop="20261216162700 +0800">
+    <title lang="zh">SQUIRREL BOY S2</title>
+    <desc>Rodney discovers he's impervious to blame and goes into business as The Blametaker!</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216162700 +0800" stop="20261216163900 +0800">
+    <title lang="zh">SQUIRREL BOY S2</title>
+    <desc>The Puggo show comes to town!</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216163900 +0800" stop="20261216165100 +0800">
+    <title lang="zh">SQUIRREL BOY S2</title>
+    <desc>Darlene believes that Andy and Rodney's friendship is in trouble, so she decides to intervene.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216165100 +0800" stop="20261216171000 +0800">
+    <title lang="zh">SQUIRREL BOY S2</title>
+    <desc>Mr. J's mounted, talking fish begins instructing Rodney.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216171000 +0800" stop="20261216172000 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Susie calls an emergency meeting with the magical community.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216172000 +0800" stop="20261216173000 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Oscar and his dad rediscover their least favorite book.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216173000 +0800" stop="20261216174000 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Hedgehog's radio show gets a ratings boost.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216174000 +0800" stop="20261216180000 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Hedgehog has his first magic lesson with Susie.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216180000 +0800" stop="20261216181000 +0800">
+    <title lang="zh">BEN 10 S4</title>
+    <desc>Ben must keep Tim Buktu from stealing a rare exhibit.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216181000 +0800" stop="20261216182000 +0800">
+    <title lang="zh">BEN 10 S4</title>
+    <desc>The Tennysons are stuck inside an inescapable funhouse.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216182000 +0800" stop="20261216183000 +0800">
+    <title lang="zh">BEN 10 S4</title>
+    <desc>Team Tennyson set off to find an alien item.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216183000 +0800" stop="20261216184000 +0800">
+    <title lang="zh">BEN 10 S4</title>
+    <desc>Ben and Gwen hear the rumour of an alien invasion.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216184000 +0800" stop="20261216185000 +0800">
+    <title lang="zh">BEN 10 S4</title>
+    <desc>A hot new restaurant in Tokyo is run by the Bugg Brothers.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216185000 +0800" stop="20261216191000 +0800">
+    <title lang="zh">BEN 10 S4</title>
+    <desc>The Twain Twins crash a sumo wrestling match event.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216191000 +0800" stop="20261216202000 +0800">
+    <title lang="zh">WE BARE BEARS: THE MOVIE</title>
+    <desc>When the bears' love of food trucks and viral videos gets out of hand, the menacing Agent Trout from the National Wildlife Control pledges to restore the 'natural order' by separating them forever.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216202000 +0800" stop="20261216220000 +0800">
+    <title lang="zh">HAPPY FEET TWO</title>
+    <desc>A little penguin struggles to find his fit in the penguin colony!</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216220000 +0800" stop="20261216223500 +0800">
+    <title lang="zh">THE PAPER S1</title>
+    <desc>Ned tags along on Mare's consumer sting story after Esmeralda gets in his head.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261216223500 +0800" stop="20261217000000 +0800">
+    <title lang="zh">MORNING GLORY</title>
+    <desc>Rachel McAdams and Harrison Ford star in this romantic comedy set in the hilarious and dysfunctional world of morning television.</desc>
+    <date>2026-12-16</date>
+  </programme>
+  <programme channel="369786" start="20261217002000 +0800" stop="20261217011000 +0800">
+    <title lang="zh">BEL-AIR S2</title>
+    <desc>Phil hosts the Banks family reunion, and Carlton works hard to impress his dad; Will considers accepting the Founder's Award nomination.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217011000 +0800" stop="20261217012000 +0800">
+    <title lang="zh">BEN 10 S4</title>
+    <desc>Ben must keep Tim Buktu from stealing a rare exhibit.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217012000 +0800" stop="20261217013000 +0800">
+    <title lang="zh">BEN 10 S4</title>
+    <desc>The Tennysons are stuck inside an inescapable funhouse.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217013000 +0800" stop="20261217014000 +0800">
+    <title lang="zh">BEN 10 S4</title>
+    <desc>Team Tennyson set off to find an alien item.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217014000 +0800" stop="20261217015000 +0800">
+    <title lang="zh">BEN 10 S4</title>
+    <desc>Ben and Gwen hear the rumour of an alien invasion.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217015000 +0800" stop="20261217020000 +0800">
+    <title lang="zh">BEN 10 S4</title>
+    <desc>A hot new restaurant in Tokyo is run by the Bugg Brothers.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217020000 +0800" stop="20261217022000 +0800">
+    <title lang="zh">BEN 10 S4</title>
+    <desc>The Twain Twins crash a sumo wrestling match event.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217022000 +0800" stop="20261217024200 +0800">
+    <title lang="zh">THE LIFE &amp; TIMES OF JUNIPER LEE S3</title>
+    <desc>Ah Mah is magically turned into a child. She and June must fight side by side to turn her back.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217024200 +0800" stop="20261217030400 +0800">
+    <title lang="zh">THE LIFE &amp; TIMES OF JUNIPER LEE S3</title>
+    <desc>Juniper disappears and it falls on Ray Ray to take charge, find his sister and save the world.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217030400 +0800" stop="20261217033000 +0800">
+    <title lang="zh">THE LIFE &amp; TIMES OF JUNIPER LEE S3</title>
+    <desc>Something is turning all the monsters in Orchid bay into freoscious beasts.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217033000 +0800" stop="20261217040000 +0800">
+    <title lang="zh">THE PAPER S1</title>
+    <desc>Ned tags along on Mare's consumer sting story after Esmeralda gets in his head.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217040000 +0800" stop="20261217045000 +0800">
+    <title lang="zh">BEL-AIR S2</title>
+    <desc>Phil hosts the Banks family reunion, and Carlton works hard to impress his dad; Will considers accepting the Founder's Award nomination.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217045000 +0800" stop="20261217050200 +0800">
+    <title lang="zh">SQUIRREL BOY S2</title>
+    <desc>Rodney discovers he's impervious to blame and goes into business as The Blametaker!</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217050200 +0800" stop="20261217051400 +0800">
+    <title lang="zh">SQUIRREL BOY S2</title>
+    <desc>The Puggo show comes to town!</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217051400 +0800" stop="20261217052600 +0800">
+    <title lang="zh">SQUIRREL BOY S2</title>
+    <desc>Darlene believes that Andy and Rodney's friendship is in trouble, so she decides to intervene.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217052600 +0800" stop="20261217054500 +0800">
+    <title lang="zh">SQUIRREL BOY S2</title>
+    <desc>Mr. J's mounted, talking fish begins instructing Rodney.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217054500 +0800" stop="20261217055500 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Susie calls an emergency meeting with the magical community.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217055500 +0800" stop="20261217060500 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Oscar and his dad rediscover their least favorite book.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217060500 +0800" stop="20261217061500 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Hedgehog's radio show gets a ratings boost.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217061500 +0800" stop="20261217063500 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Hedgehog has his first magic lesson with Susie.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217063500 +0800" stop="20261217070500 +0800">
+    <title lang="zh">CRASHBOX S2</title>
+    <desc>An outrageously insane new game show of puzzles and brainteasers for kids to play on television.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217070500 +0800" stop="20261217072700 +0800">
+    <title lang="zh">THE LIFE &amp; TIMES OF JUNIPER LEE S3</title>
+    <desc>Ah Mah is magically turned into a child. She and June must fight side by side to turn her back.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217072700 +0800" stop="20261217074900 +0800">
+    <title lang="zh">THE LIFE &amp; TIMES OF JUNIPER LEE S3</title>
+    <desc>Juniper disappears and it falls on Ray Ray to take charge, find his sister and save the world.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217074900 +0800" stop="20261217081500 +0800">
+    <title lang="zh">THE LIFE &amp; TIMES OF JUNIPER LEE S3</title>
+    <desc>Something is turning all the monsters in Orchid bay into freoscious beasts.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217081500 +0800" stop="20261217082700 +0800">
+    <title lang="zh">SQUIRREL BOY S2</title>
+    <desc>Rodney discovers he's impervious to blame and goes into business as The Blametaker!</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217082700 +0800" stop="20261217083900 +0800">
+    <title lang="zh">SQUIRREL BOY S2</title>
+    <desc>The Puggo show comes to town!</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217083900 +0800" stop="20261217085100 +0800">
+    <title lang="zh">SQUIRREL BOY S2</title>
+    <desc>Darlene believes that Andy and Rodney's friendship is in trouble, so she decides to intervene.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217085100 +0800" stop="20261217090500 +0800">
+    <title lang="zh">SQUIRREL BOY S2</title>
+    <desc>Mr. J's mounted, talking fish begins instructing Rodney.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217090500 +0800" stop="20261217093500 +0800">
+    <title lang="zh">THE PAPER S1</title>
+    <desc>Ned tags along on Mare's consumer sting story after Esmeralda gets in his head.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217093500 +0800" stop="20261217094500 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Susie calls an emergency meeting with the magical community.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217094500 +0800" stop="20261217095500 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Oscar and his dad rediscover their least favorite book.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217095500 +0800" stop="20261217100500 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Hedgehog's radio show gets a ratings boost.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217100500 +0800" stop="20261217102500 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Hedgehog has his first magic lesson with Susie.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217102500 +0800" stop="20261217103500 +0800">
+    <title lang="zh">BEN 10 S4</title>
+    <desc>Ben must keep Tim Buktu from stealing a rare exhibit.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217103500 +0800" stop="20261217104500 +0800">
+    <title lang="zh">BEN 10 S4</title>
+    <desc>The Tennysons are stuck inside an inescapable funhouse.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217104500 +0800" stop="20261217105500 +0800">
+    <title lang="zh">BEN 10 S4</title>
+    <desc>Team Tennyson set off to find an alien item.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217105500 +0800" stop="20261217110500 +0800">
+    <title lang="zh">BEN 10 S4</title>
+    <desc>Ben and Gwen hear the rumour of an alien invasion.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217110500 +0800" stop="20261217111500 +0800">
+    <title lang="zh">BEN 10 S4</title>
+    <desc>A hot new restaurant in Tokyo is run by the Bugg Brothers.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217111500 +0800" stop="20261217113500 +0800">
+    <title lang="zh">BEN 10 S4</title>
+    <desc>The Twain Twins crash a sumo wrestling match event.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217113500 +0800" stop="20261217132500 +0800">
+    <title lang="zh">PACIFIC RIM: UPRISING</title>
+    <desc>Faced with an even more fearsome alien threat, a once-promising Jaeger pilot is called back into action by his former co-pilot and a 15-year-old Jaeger hacker.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217132500 +0800" stop="20261217150500 +0800">
+    <title lang="zh">HAPPY FEET TWO</title>
+    <desc>A little penguin struggles to find his fit in the penguin colony!</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217150500 +0800" stop="20261217152700 +0800">
+    <title lang="zh">THE LIFE &amp; TIMES OF JUNIPER LEE S3</title>
+    <desc>Juniper 'June' Lee is a typical 11-year-old girl having fun with friends, dealing with siblings, schoolwork &amp; fighting the forces of mischief and chaos that hide everywhere in forms of monsters &amp; goblins.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217152700 +0800" stop="20261217154900 +0800">
+    <title lang="zh">THE LIFE &amp; TIMES OF JUNIPER LEE S3</title>
+    <desc>Ophelia enlists the gang to help her finish her student film.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217154900 +0800" stop="20261217161500 +0800">
+    <title lang="zh">THE LIFE &amp; TIMES OF JUNIPER LEE S3</title>
+    <desc>An old enemy returns and brings out the 'dark side' of Juniper Lee.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217161500 +0800" stop="20261217162700 +0800">
+    <title lang="zh">SQUIRREL BOY S2</title>
+    <desc>Leon's through with living in the wild and wants to be a pet.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217162700 +0800" stop="20261217163900 +0800">
+    <title lang="zh">SQUIRREL BOY S2</title>
+    <desc>Archie the rabbit believes he's found an ally in Salty Mike.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217163900 +0800" stop="20261217165100 +0800">
+    <title lang="zh">SQUIRREL BOY S2</title>
+    <desc>Rodney is having more trouble with Cousin Eddie and seeks advice from Grandpa Squirrel.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217165100 +0800" stop="20261217171000 +0800">
+    <title lang="zh">SQUIRREL BOY S2</title>
+    <desc>Stan the exterminator is back and he mistakes Leon for the Giant Wall Rat of Sumatra.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217171000 +0800" stop="20261217172000 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Oscar and Hedgehog spend an unusual day with a unicorn.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217172000 +0800" stop="20261217173000 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Oscar and Susie weather the spotted bear stretch together.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217173000 +0800" stop="20261217174000 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Oscar and Hedgehog travel to frozen time to help Ramona with her time babies.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217174000 +0800" stop="20261217180000 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Hedgehog goes to great lengths to help Oscar return an overdue movie.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217180000 +0800" stop="20261217181000 +0800">
+    <title lang="zh">BEN 10 S4</title>
+    <desc>Ben, Gwen and Max are brought face to face with Queen Bee.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217181000 +0800" stop="20261217182000 +0800">
+    <title lang="zh">BEN 10 S4</title>
+    <desc>Team Tennyson must save the Falls from Steam Smythe.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217182000 +0800" stop="20261217183000 +0800">
+    <title lang="zh">BEN 10 S4</title>
+    <desc>Ben, Gwen and Grandpa Max come face-to-face with Hex.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217183000 +0800" stop="20261217185000 +0800">
+    <title lang="zh">BEN 10 S4</title>
+    <desc>Ben competes in a gruelling obstacle race.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217185000 +0800" stop="20261217203500 +0800">
+    <title lang="zh">DC LEAGUE OF SUPER-PETS</title>
+    <desc>When Superman and the rest of the Justice League are kidnapped, Krypto the Super-Dog forms a rescue team of superpowered shelter pets.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217203500 +0800" stop="20261217220000 +0800">
+    <title lang="zh">THE SPONGEBOB SQUAREPANTS MOVIE</title>
+    <desc>Spongebob Squarepants leaves Bikini Bottom to track down King Neptune's stolen crown and save Mr. Krabs from execution.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217220000 +0800" stop="20261217223000 +0800">
+    <title lang="zh">THE PAPER S1</title>
+    <desc>After learning a snarky high schooler's blog has more readers than TTT, Ned and Esmeralda team up.</desc>
+    <date>2026-12-17</date>
+  </programme>
+  <programme channel="369786" start="20261217223000 +0800" stop="20261218000000 +0800">
+    <title lang="zh">WONDER WOMAN 1984</title>
+    <desc>Wonder Woman squares off against the Cheetah, a villainess who possesses superhuman strength and agility.</desc>
+    <date>2026-12-17</date>
+  </programme>
+<programme channel="369786" start="20261218010000 +0800" stop="20261218015000 +0800">
+    <title lang="zh">BEL-AIR S2</title>
+    <desc>External dilemmas throw Carlton and Will off track and prevent them from fully preparing for the Founder's Award.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218015000 +0800" stop="20261218020000 +0800">
+    <title lang="zh">BEN 10 S4</title>
+    <desc>Ben, Gwen and Max are brought face to face with Queen Bee.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218020000 +0800" stop="20261218021000 +0800">
+    <title lang="zh">BEN 10 S4</title>
+    <desc>Team Tennyson must save the Falls from Steam Smythe.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218021000 +0800" stop="20261218022000 +0800">
+    <title lang="zh">BEN 10 S4</title>
+    <desc>Ben, Gwen and Grandpa Max come face-to-face with Hex.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218022000 +0800" stop="20261218024000 +0800">
+    <title lang="zh">BEN 10 S4</title>
+    <desc>Ben competes in a gruelling obstacle race.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218024000 +0800" stop="20261218030200 +0800">
+    <title lang="zh">THE LIFE &amp; TIMES OF JUNIPER LEE S3</title>
+    <desc>Juniper 'June' Lee is a typical 11-year-old girl having fun with friends, dealing with siblings, schoolwork &amp; fighting the forces of mischief and chaos that hide everywhere in forms of monsters &amp; goblins.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218030200 +0800" stop="20261218032400 +0800">
+    <title lang="zh">THE LIFE &amp; TIMES OF JUNIPER LEE S3</title>
+    <desc>Ophelia enlists the gang to help her finish her student film.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218032400 +0800" stop="20261218035000 +0800">
+    <title lang="zh">THE LIFE &amp; TIMES OF JUNIPER LEE S3</title>
+    <desc>An old enemy returns and brings out the 'dark side' of Juniper Lee.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218035000 +0800" stop="20261218042000 +0800">
+    <title lang="zh">THE PAPER S1</title>
+    <desc>After learning a snarky high schooler's blog has more readers than TTT, Ned and Esmeralda team up.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218042000 +0800" stop="20261218051000 +0800">
+    <title lang="zh">BEL-AIR S2</title>
+    <desc>External dilemmas throw Carlton and Will off track and prevent them from fully preparing for the Founder's Award.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218051000 +0800" stop="20261218052200 +0800">
+    <title lang="zh">SQUIRREL BOY S2</title>
+    <desc>Leon's through with living in the wild and wants to be a pet.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218052200 +0800" stop="20261218053400 +0800">
+    <title lang="zh">SQUIRREL BOY S2</title>
+    <desc>Archie the rabbit believes he's found an ally in Salty Mike.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218053400 +0800" stop="20261218054600 +0800">
+    <title lang="zh">SQUIRREL BOY S2</title>
+    <desc>Rodney is having more trouble with Cousin Eddie and seeks advice from Grandpa Squirrel.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218054600 +0800" stop="20261218060500 +0800">
+    <title lang="zh">SQUIRREL BOY S2</title>
+    <desc>Stan the exterminator is back and he mistakes Leon for the Giant Wall Rat of Sumatra.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218060500 +0800" stop="20261218061500 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Oscar and Hedgehog spend an unusual day with a unicorn.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218061500 +0800" stop="20261218062500 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Oscar and Susie weather the spotted bear stretch together.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218062500 +0800" stop="20261218063500 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Oscar and Hedgehog travel to frozen time to help Ramona with her time babies.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218063500 +0800" stop="20261218065500 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Hedgehog goes to great lengths to help Oscar return an overdue movie.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218065500 +0800" stop="20261218072500 +0800">
+    <title lang="zh">CRASHBOX S2</title>
+    <desc>An outrageously insane new game show of puzzles and brainteasers for kids to play on television.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218072500 +0800" stop="20261218074700 +0800">
+    <title lang="zh">THE LIFE &amp; TIMES OF JUNIPER LEE S3</title>
+    <desc>Juniper 'June' Lee is a typical 11-year-old girl having fun with friends, dealing with siblings, schoolwork &amp; fighting the forces of mischief and chaos that hide everywhere in forms of monsters &amp; goblins.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218074700 +0800" stop="20261218080900 +0800">
+    <title lang="zh">THE LIFE &amp; TIMES OF JUNIPER LEE S3</title>
+    <desc>Ophelia enlists the gang to help her finish her student film.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218080900 +0800" stop="20261218083500 +0800">
+    <title lang="zh">THE LIFE &amp; TIMES OF JUNIPER LEE S3</title>
+    <desc>An old enemy returns and brings out the 'dark side' of Juniper Lee.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218083500 +0800" stop="20261218084700 +0800">
+    <title lang="zh">SQUIRREL BOY S2</title>
+    <desc>Leon's through with living in the wild and wants to be a pet.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218084700 +0800" stop="20261218085900 +0800">
+    <title lang="zh">SQUIRREL BOY S2</title>
+    <desc>Archie the rabbit believes he's found an ally in Salty Mike.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218085900 +0800" stop="20261218091100 +0800">
+    <title lang="zh">SQUIRREL BOY S2</title>
+    <desc>Rodney is having more trouble with Cousin Eddie and seeks advice from Grandpa Squirrel.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218091100 +0800" stop="20261218093000 +0800">
+    <title lang="zh">SQUIRREL BOY S2</title>
+    <desc>Stan the exterminator is back and he mistakes Leon for the Giant Wall Rat of Sumatra.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218093000 +0800" stop="20261218100000 +0800">
+    <title lang="zh">THE PAPER S1</title>
+    <desc>After learning a snarky high schooler's blog has more readers than TTT, Ned and Esmeralda team up.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218100000 +0800" stop="20261218101000 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Oscar and Hedgehog spend an unusual day with a unicorn.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218101000 +0800" stop="20261218102000 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Oscar and Susie weather the spotted bear stretch together.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218102000 +0800" stop="20261218103000 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Oscar and Hedgehog travel to frozen time to help Ramona with her time babies.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218103000 +0800" stop="20261218105000 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Hedgehog goes to great lengths to help Oscar return an overdue movie.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218105000 +0800" stop="20261218110000 +0800">
+    <title lang="zh">BEN 10 S4</title>
+    <desc>Ben, Gwen and Max are brought face to face with Queen Bee.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218110000 +0800" stop="20261218111000 +0800">
+    <title lang="zh">BEN 10 S4</title>
+    <desc>Team Tennyson must save the Falls from Steam Smythe.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218111000 +0800" stop="20261218112000 +0800">
+    <title lang="zh">BEN 10 S4</title>
+    <desc>Ben, Gwen and Grandpa Max come face-to-face with Hex.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218112000 +0800" stop="20261218114000 +0800">
+    <title lang="zh">BEN 10 S4</title>
+    <desc>Ben competes in a gruelling obstacle race.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218114000 +0800" stop="20261218132500 +0800">
+    <title lang="zh">DC LEAGUE OF SUPER-PETS</title>
+    <desc>When Superman and the rest of the Justice League are kidnapped, Krypto the Super-Dog forms a rescue team of superpowered shelter pets.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218132500 +0800" stop="20261218145500 +0800">
+    <title lang="zh">THE SPONGEBOB SQUAREPANTS MOVIE</title>
+    <desc>Spongebob Squarepants leaves Bikini Bottom to track down King Neptune's stolen crown and save Mr. Krabs from execution.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218145500 +0800" stop="20261218151700 +0800">
+    <title lang="zh">THE LIFE &amp; TIMES OF JUNIPER LEE S1</title>
+    <desc>June has been doing her Te Xuan Ze thing (acting as the Protector) for just over a month, and it's become a real hassle.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218151700 +0800" stop="20261218153900 +0800">
+    <title lang="zh">THE LIFE &amp; TIMES OF JUNIPER LEE S1</title>
+    <desc>When June's school chorus goes to a nursing home to perform, Roger finds half of a cursed Viking medallion.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218153900 +0800" stop="20261218161000 +0800">
+    <title lang="zh">THE LIFE &amp; TIMES OF JUNIPER LEE S1</title>
+    <desc>Every year on April Fools' Day, Orchid Bay City is overrun by practical jokes.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218161000 +0800" stop="20261218162300 +0800">
+    <title lang="zh">SQUIRREL BOY S1</title>
+    <desc>To make money to buy a new toy, Andy and Rodney set up a cart to sell sandwiches.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218162300 +0800" stop="20261218163300 +0800">
+    <title lang="zh">SQUIRREL BOY S1</title>
+    <desc>When Andy's toy rocket gets stuck in the top of the tallest tree in the park, Rodney dusts off his long-dormant tree-climbing skills to retrieve it.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218163300 +0800" stop="20261218164500 +0800">
+    <title lang="zh">SQUIRREL BOY S1</title>
+    <desc>Rodney shows off his haggling expertise at the flea market, but before long he's given away all of Andy's money.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218164500 +0800" stop="20261218170500 +0800">
+    <title lang="zh">SQUIRREL BOY S1</title>
+    <desc>Rodney and Mr. J both want to help Andy win the melon-crate derby, but they want it so much that they forget to include him when they build their carts.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218170500 +0800" stop="20261218171500 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Oscar and Hedgehog spend the day helping the monsters prepare for Sweater Breakfast in the UMPS warehouse.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218171500 +0800" stop="20261218172500 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Hedgehog attends a spooky coven sleepover.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218172500 +0800" stop="20261218173500 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Hedgehog and Max try to locate a lost bathtub.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218173500 +0800" stop="20261218175500 +0800">
+    <title lang="zh">SUMMER CAMP ISLAND S2</title>
+    <desc>Shark helps Oscar visit his past to learn something interesting about himself.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218175500 +0800" stop="20261218180500 +0800">
+    <title lang="zh">BEN 10 S4</title>
+    <desc>Ben takes it upon himself to find a mythical creature.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218180500 +0800" stop="20261218181500 +0800">
+    <title lang="zh">BEN 10 S4</title>
+    <desc>Team Tennyson transport a Quetzalcoatl through the jungle.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218181500 +0800" stop="20261218182500 +0800">
+    <title lang="zh">BEN 10 S4</title>
+    <desc>Ben, Gwen and Grandpa Max scramble to out manoeuvre Hex.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218182500 +0800" stop="20261218183500 +0800">
+    <title lang="zh">BEN 10 S4</title>
+    <desc>Ben is faced with the return of Forever Knight!</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218183500 +0800" stop="20261218185500 +0800">
+    <title lang="zh">BEN 10 S4</title>
+    <desc>The Tennysons come across a natural pit with no bottom.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218185500 +0800" stop="20261218203000 +0800">
+    <title lang="zh">ELF</title>
+    <desc>A grown man realizes that he doesn't quite fit as Santa's elf, and sets off to New York to find his identity and his father.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218203000 +0800" stop="20261218220000 +0800">
+    <title lang="zh">THE SPONGEBOB MOVIE: SPONGE OUT OF WATER</title>
+    <desc>SpongeBob travels to our world to locate a burger recipe stolen by a pirate.</desc>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="369786" start="20261218220000 +0800" stop="20261219000000 +0800">
+    <title lang="zh">THE PAPER S1</title>
+    <desc>Ned chases a story about a scammer operating through a dating app and learns Esmeralda was a victim.</desc>
+    <date>2026-12-18</date>
   </programme>
 <programme channel="484241" start="20261216000000 +0800" stop="20261216020000 +0800">
     <title lang="zh">TAR-SAN</title>
