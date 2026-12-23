@@ -3,19 +3,19 @@
   <channel id="CinemaOne.ph">
     <display-name>Cinema One</display-name>
   </channel>
-  <programme start="20261222170000 +0800" stop="20261222190000 +0800" channel="CinemaOne.ph">
+  <programme start="20261223170000 +0800" stop="20261223190000 +0800" channel="CinemaOne.ph">
     <title lang="en">Shake, Rattle &amp; Roll 12</title>
     <desc lang="en">Live schedule fetched from ClickTheCity EPG listings.</desc>
   </programme>
-  <programme start="20261222190000 +0800" stop="20261222210000 +0800" channel="CinemaOne.ph">
+  <programme start="20261223190000 +0800" stop="20261223210000 +0800" channel="CinemaOne.ph">
     <title lang="en">Last Night</title>
     <desc lang="en">Live schedule fetched from ClickTheCity EPG listings.</desc>
   </programme>
-  <programme start="20261222210000 +0800" stop="20261222230000 +0800" channel="CinemaOne.ph">
+  <programme start="20261223210000 +0800" stop="20261223230000 +0800" channel="CinemaOne.ph">
     <title lang="en">The Love Affair</title>
     <desc lang="en">Live schedule fetched from ClickTheCity EPG listings.</desc>
   </programme>
-  <programme start="20261222230000 +0800" stop="20261223010000 +0800" channel="CinemaOne.ph">
+  <programme start="20261223230000 +0800" stop="20261224010000 +0800" channel="CinemaOne.ph">
     <title lang="en">Abandoned</title>
     <desc lang="en">Live schedule fetched from ClickTheCity EPG listings.</desc>
   </programme>
